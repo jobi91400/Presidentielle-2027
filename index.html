@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Présidentielle 2027 : comparer les programmes</title>
+  <meta name="description" content="Comparatif neutre et sourcé des mesures des 15 principaux candidats à l'élection présidentielle 2027, thème par thème.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="eyebrow">Élection présidentielle 2027</p>
+      <h1>Comparer les programmes</h1>
+      <p class="lede">Les mesures des 15 principaux candidats, thème par thème, avec leurs sources. Ce site ne donne aucune consigne de vote : il sert à se faire son propre avis.</p>
+      <p class="meta" id="meta"></p>
+    </div>
+  </header>
+
+  <nav class="controls" aria-label="Affichage">
+    <div class="wrap">
+      <div class="segmented" role="tablist">
+        <button role="tab" data-view="theme" aria-selected="true">Par thème</button>
+        <button role="tab" data-view="candidat" aria-selected="false">Par candidat</button>
+        <button role="tab" data-view="comparer" aria-selected="false">Comparer</button>
+      </div>
+      <div class="control-row">
+        <label class="field">
+          <span>Rechercher</span>
+          <input type="search" id="recherche" placeholder="ex. SMIC, nucléaire, référendum">
+        </label>
+        <label class="field">
+          <span>Trier</span>
+          <select id="tri">
+            <option value="alpha">Ordre alphabétique</option>
+            <option value="sondage">Dernier sondage</option>
+          </select>
+        </label>
+      </div>
+    </div>
+  </nav>
+
+  <main class="wrap" id="app">
+    <p class="loading">Chargement des données…</p>
+  </main>
+
+  <section class="wrap note" id="methodo">
+    <h2>Méthode et limites</h2>
+    <ul>
+      <li>Les mesures sont résumées à partir des sites de campagne, des documents publiés par les candidats et des agrégateurs <a href="https://trouvetoncandidat.fr/">trouvetoncandidat.fr</a> et <a href="https://poligraph.fr/elections/presidentielle-2027">Poligraph</a>. Chaque fiche donne ses sources : vérifiez-les avant de vous faire un avis.</li>
+      <li>Pour chaque thème, seules les mesures les plus marquantes sont retenues (deux ou trois au plus). Un thème vide signifie qu'aucune proposition n'a été trouvée, pas que le candidat n'a pas d'avis.</li>
+      <li>Beaucoup de candidats n'ont pas encore publié de programme complet. Leur statut est indiqué, et l'étude est mise à jour régulièrement.</li>
+      <li>Les familles politiques reprennent le classement de <a href="https://presidentielle2027-france.fr/programmes-en-detail">presidentielle2027-france.fr</a>. Le sondage sert seulement de repère.</li>
+      <li>Une erreur ou un oubli ? Ouvrez une « issue » sur le dépôt GitHub du site.</li>
+    </ul>
+  </section>
+
+  <footer class="wrap site-footer">
+    <p>Site indépendant, sans lien avec un candidat ou un parti.</p>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
