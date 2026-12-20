@@ -160,6 +160,25 @@
           "dette2032": 135.4,
           "url": "https://trajectoiresfrance.com/programmes/rn"
         }
+      },
+      "equipe": {
+        "pm": "Jordan Bardella",
+        "pmStatut": "annonce",
+        "pmDetail": "Marine Le Pen l'a confirmé : « J'ai toujours dit que ce serait Jordan Bardella qui serait Premier ministre. » Il serait aussi son candidat de remplacement si elle était empêchée.",
+        "gouvernement": "Un « gouvernement d'union nationale », pas uniquement composé de cadres ou de parlementaires du RN, ouvert à l'électorat de la droite (Jordan Bardella, Le Figaro, 12 juillet 2026). Aucun ministre nommé à ce jour.",
+        "equipe": [],
+        "sources": [
+          {
+            "libelle": "Europe 1 : Le Pen sur Bardella à Matignon",
+            "url": "https://www.europe1.fr/politique/rn-marine-le-pen-assure-que-jordan-bardella-demeure-celui-qui-a-vocation-a-devenir-premier-ministre-269025",
+            "date": "2025-01-29"
+          },
+          {
+            "libelle": "AFP : Bardella plaide pour un gouvernement d'union nationale",
+            "url": "https://www.bluewin.ch/fr/infos/monde/bardella-plaide-pour-un-gouvernement-depassant-le-rn-d-union-nationale-li.3525920",
+            "date": "2026-07-12"
+          }
+        ]
       }
     },
     {
@@ -259,6 +278,20 @@
           "dette2032": 141.9,
           "url": "https://trajectoiresfrance.com/programmes/lfi"
         }
+      },
+      "equipe": {
+        "pm": null,
+        "pmStatut": "non",
+        "pmDetail": "Aucun nom annoncé. Le 3 mai 2026, il a présenté ses proches comme « les visages de notre futur gouvernement ». La presse cite Clémence Guetté, Manuel Bompard ou Mathilde Panot, sans annonce de sa part.",
+        "gouvernement": "Il a déjà décrit un gouvernement associant des ministres et de nombreux « hauts-commissaires » chargés de missions transversales (eau, planification écologique…).",
+        "equipe": [],
+        "sources": [
+          {
+            "libelle": "L'Essentiel de l'éco : qui serait le Premier ministre de Mélenchon ?",
+            "url": "https://lessentieldeleco.fr/9723-qui-serait-le-premier-ministre-de-melenchon/",
+            "date": "2026-11-23"
+          }
+        ]
       }
     },
     {
@@ -354,6 +387,31 @@
           "url": "https://trajectoiresfrance.com/programmes/nouvelle-energie",
           "note": "Si les 200 Md€ d'économies annoncés étaient retenus en totalité, le solde deviendrait positif."
         }
+      },
+      "equipe": {
+        "pm": null,
+        "pmStatut": "non",
+        "pmDetail": "Aucun nom annoncé.",
+        "gouvernement": "Un « gouvernement commando, resserré », nommé immédiatement, avec des missions fixées pour les 200 premiers jours. Les ministres qui n'auraient pas lancé leurs réformes seraient remplacés (BFMTV, 3 novembre 2026).",
+        "equipe": [
+          "Philippe Castanet : directeur de campagne, ancien préfet",
+          "Hervé Novelli : pilotage du projet, ancien ministre",
+          "Alexandra Martin : lien avec les parlementaires, députée",
+          "Alexandra Borchio-Fontimp : porte-parole au Sénat",
+          "Franck Tapiro : communication numérique"
+        ],
+        "sources": [
+          {
+            "libelle": "Kohen Avocats : le « gouvernement commando »",
+            "url": "https://kohenavocats.com/programme-david-lisnard-2027-gouvernement-commando-provinces-referendum-constitution/",
+            "date": "2026-11-09"
+          },
+          {
+            "libelle": "Sud Radio : les piliers de la campagne Lisnard",
+            "url": "https://www.sudradio.fr/politique/presidentielle-qui-sont-les-piliers-engages-aux-cotes-de-david-lisnard",
+            "date": "2026-12-03"
+          }
+        ]
       }
     },
     {
@@ -452,6 +510,32 @@
           "url": "https://trajectoiresfrance.com/programmes/place-publique",
           "note": "Une partie du financement annoncé passe par l'Union européenne et ne figure pas dans les comptes publics français."
         }
+      },
+      "equipe": {
+        "pm": null,
+        "pmStatut": "non",
+        "pmDetail": "Aucun nom annoncé. L'ancien Premier ministre Bernard Cazeneuve l'a rejoint le 18 décembre 2026, sans rôle gouvernemental annoncé.",
+        "gouvernement": "Pas de composition annoncée.",
+        "equipe": [
+          "Alexandre Ouizille : directeur de campagne, sénateur PS",
+          "Carole Delga et Yannick Jadot : comité politique",
+          "Olivier Faure : membre du comité politique",
+          "Nicolas Mayer-Rossignol : pôle projet",
+          "Pierre Jouvet : médias et porte-parole",
+          "Laurence Rossignol : finances de campagne"
+        ],
+        "sources": [
+          {
+            "libelle": "Public Sénat : l'organigramme de campagne",
+            "url": "https://www.publicsenat.fr/actualites/politique/document-lorganigramme-de-campagne-complet-de-raphael-glucksmann-olivier-faure-membre-du-comite-politique",
+            "date": "2026-11-06"
+          },
+          {
+            "libelle": "Paris Match : soutien de Bernard Cazeneuve",
+            "url": "https://www.parismatch.be/actualites/monde/2026/12/18/presidentielle-francaise-raphael-glucksmann-recoit-le-soutien-de-lancien-premier-ministre-bernard-cazeneuve-5PX2RMVBJFEEJJRQJ63KB6VGGA/",
+            "date": "2026-12-18"
+          }
+        ]
       }
     },
     {
@@ -553,6 +637,29 @@
           "url": "https://trajectoiresfrance.com/programmes/horizons",
           "note": "Seules 4 mesures sur 31 sont chiffrées : le solde va de −40 à +48 Md€ selon les hypothèses."
         }
+      },
+      "equipe": {
+        "pm": null,
+        "pmStatut": "non",
+        "pmDetail": "Aucun nom annoncé.",
+        "gouvernement": "Pas de composition annoncée. Plusieurs ministres en poste le soutiennent, dont Maud Bregeon et Benjamin Haddad.",
+        "equipe": [
+          "Christophe Béchu : direction collégiale, secrétaire général d'Horizons",
+          "Marie Guévenoux : direction collégiale, ancienne ministre",
+          "Gilles Boyer : direction collégiale, eurodéputé"
+        ],
+        "sources": [
+          {
+            "libelle": "La Gazette France : direction collégiale de campagne",
+            "url": "https://www.lagazettefrance.fr/article/direction-collegiale-meeting-le-5-juillet-philippe-lance-sa-campagne-pour-2027",
+            "date": "2026-05-10"
+          },
+          {
+            "libelle": "LCP : les ministres qui soutiennent Philippe",
+            "url": "https://lcp.fr/actualites/presidentielle-2027-la-ministre-maud-bregeon-soutient-edouard-philippe-et-les-autres",
+            "date": null
+          }
+        ]
       }
     },
     {
@@ -652,6 +759,26 @@
           "url": "https://trajectoiresfrance.com/programmes/renaissance",
           "note": "La suppression de la CSG sur les salaires, mesure phare, n'est pas chiffrée dans cette évaluation : son coût réduirait fortement le solde."
         }
+      },
+      "equipe": {
+        "pm": null,
+        "pmStatut": "non",
+        "pmDetail": "Aucun nom annoncé.",
+        "gouvernement": "Pas de composition annoncée. Il promet de ne pas faire une « saison 3 du macronisme » ni de reprendre « les mêmes ».",
+        "equipe": [
+          "Maxime Cordier, Fanny Anor et Franck Riester : trio de direction de campagne",
+          "Prisca Thévenot : mobilisation et territoires",
+          "Thomas Cazenave : comité des maires",
+          "Céline Géraud : communication",
+          "Violette Spillebout, Jean-Charles Orsucci, Rachel-Flore Pardo, Jad Zahab, Abdoulaye Kante : porte-parole"
+        ],
+        "sources": [
+          {
+            "libelle": "LCP : Attal présente son équipe de campagne",
+            "url": "https://lcp.fr/actualites/presidentielle-gabriel-attal-presente-son-equipe-de-campagne-et-promet-de-ne-pas-faire",
+            "date": "2026-09-03"
+          }
+        ]
       }
     },
     {
@@ -749,6 +876,28 @@
           "url": "https://trajectoiresfrance.com/programmes/lr",
           "note": "Plusieurs lignes peuvent se recouper (double comptage possible) et les chiffres viennent surtout de la presse, faute de document complet."
         }
+      },
+      "equipe": {
+        "pm": null,
+        "pmStatut": "non",
+        "pmDetail": "Aucun nom annoncé : il choisira selon les résultats des législatives. Il exclut Jordan Bardella et Éric Zemmour, et cite David Lisnard et Robert Ménard comme des personnes avec qui il pourrait travailler.",
+        "gouvernement": "Quinze ministres, « pas un de plus ».",
+        "equipe": [
+          "Othman Nasrou : coordinateur, secrétaire général de LR",
+          "Agnès Evren, Pierre-Henri Dumont, Céline Imart, Geoffroy Didier, Laurence Garnier, Kristell Niasme, Jonas Haddad, Antoine Vermorel-Marques : porte-parole"
+        ],
+        "sources": [
+          {
+            "libelle": "Parlons Politique : Retailleau et Matignon",
+            "url": "https://www.parlons-politique.fr/elections/presidentielle-2027-retailleau-exclut-bardella-a-matignon-mais-laisse-ouverte-la-porte-aux-ralliements-individuels_30742/",
+            "date": "2026-11-03"
+          },
+          {
+            "libelle": "Public Sénat : les porte-parole de Retailleau",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-qui-sont-les-porte-parole-de-bruno-retailleau",
+            "date": "2026-09-08"
+          }
+        ]
       }
     },
     {
@@ -833,6 +982,14 @@
           "Transfert de 3,5 Md€ du budget de la défense vers l'école"
         ],
         "evaluation": null
+      },
+      "equipe": {
+        "pm": null,
+        "pmStatut": "non",
+        "pmDetail": "Aucun nom annoncé à ce jour.",
+        "gouvernement": "Pas de composition annoncée.",
+        "equipe": [],
+        "sources": []
       }
     },
     {
@@ -921,6 +1078,14 @@
           "Immigration : 5 Md€/an"
         ],
         "evaluation": null
+      },
+      "equipe": {
+        "pm": null,
+        "pmStatut": "non",
+        "pmDetail": "Aucun nom annoncé à ce jour.",
+        "gouvernement": "Pas de composition annoncée.",
+        "equipe": [],
+        "sources": []
       }
     },
     {
@@ -1014,6 +1179,22 @@
           "url": "https://trajectoiresfrance.com/programmes/reconquete",
           "note": "Le programme écrit n'existe pas encore : les chiffres viennent surtout de déclarations."
         }
+      },
+      "equipe": {
+        "pm": null,
+        "pmStatut": "non",
+        "pmDetail": "Aucun nom annoncé. Sarah Knafo, eurodéputée, porte l'économie et les finances publiques dans la campagne. Aucun poste ne lui a été annoncé.",
+        "gouvernement": "Pas de composition annoncée.",
+        "equipe": [
+          "Sarah Knafo : économie, fiscalité et finances publiques"
+        ],
+        "sources": [
+          {
+            "libelle": "Public Sénat : Sarah Knafo dans la campagne",
+            "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-sarah-knafo-une-campagne-peut-en-cacher-une-autre",
+            "date": "2026-09-01"
+          }
+        ]
       }
     },
     {
@@ -1074,6 +1255,14 @@
         ],
         "economies": [],
         "evaluation": null
+      },
+      "equipe": {
+        "pm": null,
+        "pmStatut": "non",
+        "pmDetail": "Aucun nom annoncé à ce jour.",
+        "gouvernement": "Pas de composition annoncée.",
+        "equipe": [],
+        "sources": []
       }
     },
     {
@@ -1159,6 +1348,14 @@
           "Extinction de niches fiscales : 35 Md€/an au bout de cinq ans"
         ],
         "evaluation": null
+      },
+      "equipe": {
+        "pm": null,
+        "pmStatut": "non",
+        "pmDetail": "Aucun nom annoncé à ce jour.",
+        "gouvernement": "Pas de composition annoncée.",
+        "equipe": [],
+        "sources": []
       }
     },
     {
@@ -1231,6 +1428,14 @@
           "Baisse du nombre de fonctionnaires (non chiffrée)"
         ],
         "evaluation": null
+      },
+      "equipe": {
+        "pm": null,
+        "pmStatut": "non",
+        "pmDetail": "Aucun nom annoncé à ce jour.",
+        "gouvernement": "Pas de composition annoncée.",
+        "equipe": [],
+        "sources": []
       }
     },
     {
@@ -1310,6 +1515,14 @@
           "Budget de la présidence divisé par deux"
         ],
         "evaluation": null
+      },
+      "equipe": {
+        "pm": null,
+        "pmStatut": "non",
+        "pmDetail": "Aucun nom annoncé à ce jour.",
+        "gouvernement": "Pas de composition annoncée.",
+        "equipe": [],
+        "sources": []
       }
     },
     {
@@ -1382,6 +1595,14 @@
           "Sortie de l'UE : 20 Md€/an"
         ],
         "evaluation": null
+      },
+      "equipe": {
+        "pm": null,
+        "pmStatut": "non",
+        "pmDetail": "Aucun nom annoncé à ce jour.",
+        "gouvernement": "Pas de composition annoncée.",
+        "equipe": [],
+        "sources": []
       }
     }
   ],

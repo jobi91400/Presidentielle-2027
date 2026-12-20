@@ -137,3 +137,10 @@ table.compare { width: 100%; border-collapse: collapse; background: var(--surfac
   .eco-head { display: none; }
   .eco-cols { grid-template-columns: 1fr; }
 }
+
+/* Équipes */
+.card h4 { margin: 8px 0 2px; font-size: 14px; color: var(--muted); }
+.card p { margin: 0; }
+.pm { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.card .sources { margin-top: 6px; padding-left: 18px; }
+@media (max-width: 900px) { .segmented { flex-wrap: wrap; } }

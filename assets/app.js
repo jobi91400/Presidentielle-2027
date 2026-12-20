@@ -168,9 +168,35 @@
       ecoChart(list) + `<div class="eco-list">${cards}</div>`;
   }
 
+  function renderEquipes() {
+    const list = sorted();
+    const annonces = list.filter((c) => c.equipe && c.equipe.pmStatut === "annonce").length;
+    const cards = list.map((c) => {
+      const e = c.equipe;
+      if (!e) return "";
+      const pm = e.pmStatut === "annonce"
+        ? `<p class="pm"><span class="badge complet">Premier ministre annoncé</span> <strong>${esc(e.pm)}</strong></p>`
+        : `<p class="pm"><span class="badge">Premier ministre</span> <span class="none">non annoncé</span></p>`;
+      const equipe = e.equipe.length ? `<h4>Équipe de campagne</h4>${measureList(e.equipe)}` : "";
+      const sources = e.sources.length
+        ? `<ul class="sources">${e.sources.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.libelle)}</a>${s.date ? `, ${fmtDate(s.date)}` : ""}</li>`).join("")}</ul>`
+        : "";
+      return `<article class="card">
+        <h3><button data-open="${c.id}">${esc(c.nom)}</button></h3>
+        <div class="who">${esc(c.parti)}</div>
+        ${pm}
+        <p>${highlight(e.pmDetail)}</p>
+        <h4>Gouvernement</h4><p>${highlight(e.gouvernement)}</p>
+        ${equipe}
+        ${sources}
+      </article>`;
+    }).join("");
+    app.innerHTML = `<p class="lede eco-intro">Aucun candidat n'a encore dévoilé de gouvernement. À ce jour, ${annonces === 1 ? "un seul a annoncé" : annonces + " ont annoncé"} son Premier ministre. Cette page rassemble ce qui a été dit sur Matignon et sur la forme du futur gouvernement, ainsi que les principaux membres des équipes de campagne. Les noms avancés par la presse sans annonce du candidat sont signalés comme tels.</p><div class="grid">${cards}</div>`;
+  }
+
   function render() {
     document.querySelectorAll(".segmented button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.view === state.view)));
-    ({ theme: renderTheme, candidat: renderCandidat, comparer: renderComparer, economie: renderEconomie })[state.view]();
+    ({ theme: renderTheme, candidat: renderCandidat, comparer: renderComparer, economie: renderEconomie, equipes: renderEquipes })[state.view]();
     writeHash();
   }
 
@@ -184,7 +210,7 @@
   }
   function readHash() {
     const p = new URLSearchParams(location.hash.slice(1));
-    if (["theme", "candidat", "comparer", "economie"].includes(p.get("vue"))) state.view = p.get("vue");
+    if (["theme", "candidat", "comparer", "economie", "equipes"].includes(p.get("vue"))) state.view = p.get("vue");
     if (p.get("theme") && DATA.themes.some((t) => t.id === p.get("theme"))) state.theme = p.get("theme");
     const c = p.get("c");
     if (c && state.view === "candidat") state.candidat = c;
