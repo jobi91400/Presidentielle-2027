@@ -5,16 +5,46 @@
     "url": "https://sondax.fr/"
   },
   "themes": [
-    { "id": "travail", "nom": "Travail et pouvoir d'achat" },
-    { "id": "retraites", "nom": "Retraites" },
-    { "id": "impots", "nom": "Impôts et budget" },
-    { "id": "sante", "nom": "Santé" },
-    { "id": "ecole", "nom": "École et jeunesse" },
-    { "id": "immigration", "nom": "Immigration" },
-    { "id": "securite", "nom": "Sécurité et justice" },
-    { "id": "ecologie", "nom": "Écologie et énergie" },
-    { "id": "europe", "nom": "Europe, international et défense" },
-    { "id": "institutions", "nom": "Institutions" }
+    {
+      "id": "travail",
+      "nom": "Travail et pouvoir d'achat"
+    },
+    {
+      "id": "retraites",
+      "nom": "Retraites"
+    },
+    {
+      "id": "impots",
+      "nom": "Impôts et budget"
+    },
+    {
+      "id": "sante",
+      "nom": "Santé"
+    },
+    {
+      "id": "ecole",
+      "nom": "École et jeunesse"
+    },
+    {
+      "id": "immigration",
+      "nom": "Immigration"
+    },
+    {
+      "id": "securite",
+      "nom": "Sécurité et justice"
+    },
+    {
+      "id": "ecologie",
+      "nom": "Écologie et énergie"
+    },
+    {
+      "id": "europe",
+      "nom": "Europe, international et défense"
+    },
+    {
+      "id": "institutions",
+      "nom": "Institutions"
+    }
   ],
   "candidats": [
     {
@@ -29,21 +59,107 @@
       "siteOfficiel": "https://rassemblementnational.fr/",
       "fiche": "https://trouvetoncandidat.fr/programme/marine-le-pen/",
       "sources": [
-        { "libelle": "Lettre ouverte aux professionnels de l'immobilier", "url": "https://rassemblementnational.fr/", "date": "2026-09-21" },
-        { "libelle": "Manifeste « M la France » (programme 2022)", "url": "https://mlafrance.fr/", "date": "2022-03-28" },
-        { "libelle": "Fiche Poligraph (252 mesures)", "url": "https://poligraph.fr/elections/presidentielle-2027/candidats/marine-le-pen", "date": "2026-11-28" }
+        {
+          "libelle": "Lettre ouverte aux professionnels de l'immobilier",
+          "url": "https://rassemblementnational.fr/",
+          "date": "2026-09-21"
+        },
+        {
+          "libelle": "Manifeste « M la France » (programme 2022)",
+          "url": "https://mlafrance.fr/",
+          "date": "2022-03-28"
+        },
+        {
+          "libelle": "Fiche Poligraph (252 mesures)",
+          "url": "https://poligraph.fr/elections/presidentielle-2027/candidats/marine-le-pen",
+          "date": "2026-11-28"
+        }
       ],
       "mesures": {
-        "travail": ["Exonérer de hausse de cotisations patronales les entreprises qui augmentent les salaires de 10 %, jusqu'à 3 SMIC", "Mettre fin au travail détaché", "Allonger le congé de proche aidant de 3 à 12 mois sur une carrière"],
-        "retraites": ["Indexer l'âge de départ (60 à 62 ans) et la durée de cotisation sur l'âge d'entrée dans un emploi stable", "Porter les petites retraites à 1 000 €", "Refuser tout allongement de l'âge de départ"],
-        "impots": ["Ramener les prélèvements obligatoires de 46 % à 40 % du PIB à moyen terme", "Supprimer l'IFI et créer un impôt sur la fortune financière", "Supprimer la CFE, premier impôt de production visé"],
-        "sante": ["Plan d'urgence de 20 milliards d'euros pour la santé", "Supprimer les ARS", "Plan EHPAD avec un milliard d'euros supplémentaire"],
-        "ecole": ["Priorité absolue au français, aux mathématiques et à l'histoire de France en primaire", "Viser 40 % de jeunes en filière professionnelle dès la fin de la 3e", "Revaloriser la grille des enseignants de 3 % par an"],
-        "immigration": ["Inscrire la nationalité et la « priorité nationale » dans la Constitution par référendum", "Réserver les allocations familiales aux familles dont au moins un parent est français", "Supprimer le droit du sol et le regroupement familial"],
-        "securite": ["Porter le nombre de places de prison à 85 000", "Rétablir les peines planchers", "Recruter plusieurs milliers de magistrats en cinq ans"],
-        "ecologie": ["Baisser immédiatement le prix de l'électricité de 30 % et sortir du marché européen de l'électricité", "Prolonger les réacteurs actuels et construire 20 EPR2 d'ici 2045", "Abandonner l'éolien et mettre fin aux subventions aux énergies intermittentes"],
-        "europe": ["Retirer la France du commandement intégré de l'OTAN", "Créer une Union francophone à contenu culturel et économique", "Renforcer la coopération de défense avec le Royaume-Uni"],
-        "institutions": ["Instaurer le référendum d'initiative citoyenne (RIC)", "Mettre en place la proportionnelle"]
+        "travail": [
+          "Exonérer de hausse de cotisations patronales les entreprises qui augmentent les salaires de 10 %, jusqu'à 3 SMIC",
+          "Mettre fin au travail détaché",
+          "Allonger le congé de proche aidant de 3 à 12 mois sur une carrière"
+        ],
+        "retraites": [
+          "Indexer l'âge de départ (60 à 62 ans) et la durée de cotisation sur l'âge d'entrée dans un emploi stable",
+          "Porter les petites retraites à 1 000 €",
+          "Refuser tout allongement de l'âge de départ"
+        ],
+        "impots": [
+          "Ramener les prélèvements obligatoires de 46 % à 40 % du PIB à moyen terme",
+          "Supprimer l'IFI et créer un impôt sur la fortune financière",
+          "Supprimer la CFE, premier impôt de production visé"
+        ],
+        "sante": [
+          "Plan d'urgence de 20 milliards d'euros pour la santé",
+          "Supprimer les ARS",
+          "Plan EHPAD avec un milliard d'euros supplémentaire"
+        ],
+        "ecole": [
+          "Priorité absolue au français, aux mathématiques et à l'histoire de France en primaire",
+          "Viser 40 % de jeunes en filière professionnelle dès la fin de la 3e",
+          "Revaloriser la grille des enseignants de 3 % par an"
+        ],
+        "immigration": [
+          "Inscrire la nationalité et la « priorité nationale » dans la Constitution par référendum",
+          "Réserver les allocations familiales aux familles dont au moins un parent est français",
+          "Supprimer le droit du sol et le regroupement familial"
+        ],
+        "securite": [
+          "Porter le nombre de places de prison à 85 000",
+          "Rétablir les peines planchers",
+          "Recruter plusieurs milliers de magistrats en cinq ans"
+        ],
+        "ecologie": [
+          "Baisser immédiatement le prix de l'électricité de 30 % et sortir du marché européen de l'électricité",
+          "Prolonger les réacteurs actuels et construire 20 EPR2 d'ici 2045",
+          "Abandonner l'éolien et mettre fin aux subventions aux énergies intermittentes"
+        ],
+        "europe": [
+          "Retirer la France du commandement intégré de l'OTAN",
+          "Créer une Union francophone à contenu culturel et économique",
+          "Renforcer la coopération de défense avec le Royaume-Uni"
+        ],
+        "institutions": [
+          "Instaurer le référendum d'initiative citoyenne (RIC)",
+          "Mettre en place la proportionnelle"
+        ]
+      },
+      "economie": {
+        "annonce": "140 milliards d'euros d'économies nettes d'ici 2032 et au moins 30 milliards de baisses d'impôts nettes (discours du 6 octobre 2026).",
+        "depenses": [
+          "Retour du départ à 60-62 ans : 22,4 Md€/an",
+          "Provision pour « droits nouveaux » : 15 Md€/an",
+          "Outre-mer : 0,7 Md€/an"
+        ],
+        "baissesImpots": [
+          "Baisse ou suppression des impôts de production (CFE, CVAE, C3S) : 13,1 Md€/an",
+          "TVA de 20 % à 5,5 % sur l'énergie et les carburants : 11,3 Md€/an",
+          "Suppression de la TVA sur 100 produits de première nécessité : 5,1 Md€/an",
+          "Exonération d'impôt sur le revenu des moins de 30 ans : 2,9 Md€/an"
+        ],
+        "recettes": [
+          "Part de l'impôt sur les sociétés assise sur le chiffre d'affaires : 7,5 Md€/an",
+          "Lutte contre les fraudes : 4,8 Md€/an",
+          "Impôt sur la fortune financière à la place de l'IFI : 4 Md€/an",
+          "Taxe sur les transactions intra-journalières : 3 Md€/an"
+        ],
+        "economies": [
+          "Baisse de la contribution au budget de l'UE : 13,1 Md€/an",
+          "Réorganisation des agences et opérateurs de l'État : 10,1 Md€/an",
+          "Lutte contre les dépenses indues de l'assurance maladie : 9,5 Md€/an",
+          "Prix national de l'électricité : 9,3 Md€/an",
+          "Prestations de solidarité réservées aux Français : 8,5 Md€/an"
+        ],
+        "evaluation": {
+          "cout": 73.6,
+          "financement": 112.4,
+          "solde": 38.8,
+          "deficit2032": 6.2,
+          "dette2032": 135.4,
+          "url": "https://trajectoiresfrance.com/programmes/rn"
+        }
       }
     },
     {
@@ -58,20 +174,91 @@
       "siteOfficiel": "https://melenchon2027.fr/",
       "fiche": "https://trouvetoncandidat.fr/programme/jean-luc-melenchon/",
       "sources": [
-        { "libelle": "Site de campagne (salaires, retraites, impôts)", "url": "https://melenchon2027.fr/", "date": "2026-11-11" },
-        { "libelle": "Fiche Poligraph (1 533 mesures)", "url": "https://poligraph.fr/elections/presidentielle-2027/candidats/jean-luc-melenchon", "date": "2026-11-28" }
+        {
+          "libelle": "Site de campagne (salaires, retraites, impôts)",
+          "url": "https://melenchon2027.fr/",
+          "date": "2026-11-11"
+        },
+        {
+          "libelle": "Fiche Poligraph (1 533 mesures)",
+          "url": "https://poligraph.fr/elections/presidentielle-2027/candidats/jean-luc-melenchon",
+          "date": "2026-11-28"
+        }
       ],
       "mesures": {
-        "travail": ["Porter le SMIC à 1 700 € nets immédiatement", "Revenir aux 35 heures avec majoration des heures supplémentaires", "Instaurer une sixième semaine de congés payés"],
-        "retraites": ["Abroger la réforme à 64 ans et revenir à la retraite à 60 ans à taux plein avec 40 annuités", "Porter au minimum au niveau du SMIC toutes les pensions pour une carrière complète", "Supprimer la décote sur les pensions"],
-        "impots": ["Plus de 100 milliards d'euros de recettes supplémentaires, prélevées sur les plus riches", "Rétablir un ISF renforcé (10 milliards d'euros)", "Passer l'impôt sur le revenu à 14 tranches"],
-        "sante": ["Maternités de proximité à moins de 30 minutes de chaque habitant", "Former et recruter plus de pédiatres et de pédopsychiatres dans le public", "Créer un service public de prévention périnatale"],
-        "ecole": ["Intégrer les crèches au service public de la petite enfance", "Interdire les aides publiques aux crèches privées lucratives"],
-        "immigration": ["Abroger les tests osseux pour les mineurs étrangers", "Appliquer la présomption de minorité"],
-        "securite": ["Ne pas sanctionner les mineurs victimes de traite", "Plan de lutte contre les infanticides"],
-        "ecologie": ["Plan climat visant la neutralité carbone en 2050", "Interdire les coupures d'électricité, de chaleur et de gaz toute l'année"],
-        "europe": ["Lever les brevets sur les vaccins", "Relocaliser la production de médicaments"],
-        "institutions": ["Instaurer le référendum d'initiative citoyenne (RIC)", "Faire élire les administrateurs de la Sécurité sociale par les assurés"]
+        "travail": [
+          "Porter le SMIC à 1 700 € nets immédiatement",
+          "Revenir aux 35 heures avec majoration des heures supplémentaires",
+          "Instaurer une sixième semaine de congés payés"
+        ],
+        "retraites": [
+          "Abroger la réforme à 64 ans et revenir à la retraite à 60 ans à taux plein avec 40 annuités",
+          "Porter au minimum au niveau du SMIC toutes les pensions pour une carrière complète",
+          "Supprimer la décote sur les pensions"
+        ],
+        "impots": [
+          "Plus de 100 milliards d'euros de recettes supplémentaires, prélevées sur les plus riches",
+          "Rétablir un ISF renforcé (10 milliards d'euros)",
+          "Passer l'impôt sur le revenu à 14 tranches"
+        ],
+        "sante": [
+          "Maternités de proximité à moins de 30 minutes de chaque habitant",
+          "Former et recruter plus de pédiatres et de pédopsychiatres dans le public",
+          "Créer un service public de prévention périnatale"
+        ],
+        "ecole": [
+          "Intégrer les crèches au service public de la petite enfance",
+          "Interdire les aides publiques aux crèches privées lucratives"
+        ],
+        "immigration": [
+          "Abroger les tests osseux pour les mineurs étrangers",
+          "Appliquer la présomption de minorité"
+        ],
+        "securite": [
+          "Ne pas sanctionner les mineurs victimes de traite",
+          "Plan de lutte contre les infanticides"
+        ],
+        "ecologie": [
+          "Plan climat visant la neutralité carbone en 2050",
+          "Interdire les coupures d'électricité, de chaleur et de gaz toute l'année"
+        ],
+        "europe": [
+          "Lever les brevets sur les vaccins",
+          "Relocaliser la production de médicaments"
+        ],
+        "institutions": [
+          "Instaurer le référendum d'initiative citoyenne (RIC)",
+          "Faire élire les administrateurs de la Sécurité sociale par les assurés"
+        ]
+      },
+      "economie": {
+        "annonce": "Selon le document de LFI : environ 81,7 Md€ de dépenses nouvelles et 106,4 Md€ de recettes nouvelles en 2027, soit 24,7 Md€ de déficit en moins. S'y ajoutent 100 Md€ par an d'investissements par un pôle public bancaire, hors budget.",
+        "annonceSource": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+        "depenses": [
+          "Retour à la retraite à 60 ans avec 40 annuités : 77,3 Md€/an selon l'évaluation (9 Md€ en 2027 selon LFI)",
+          "Hausse du point d'indice des fonctionnaires : 17 Md€/an",
+          "« Sécurité sociale intégrale » : 17,1 Md€/an",
+          "Plan d'investissement BTP et logement : 12 Md€/an",
+          "Énergies renouvelables : 10,6 Md€/an"
+        ],
+        "baissesImpots": [],
+        "recettes": [
+          "Taxation des bénéfices des multinationales localisés à l'étranger : 26 Md€/an",
+          "Rabot sur les niches fiscales et sociales : 22 Md€/an",
+          "Réforme des droits de succession (« héritage maximum ») : 12,5 à 20 Md€/an",
+          "Impôt plancher de 2 % sur les patrimoines de plus de 100 M€ : 10 à 15 Md€/an",
+          "Rétablissement de la CVAE : 11 Md€/an",
+          "ISF renforcé : 10 Md€/an"
+        ],
+        "economies": [],
+        "evaluation": {
+          "cout": 156.2,
+          "financement": 98.0,
+          "solde": -58.2,
+          "deficit2032": 8.3,
+          "dette2032": 141.9,
+          "url": "https://trajectoiresfrance.com/programmes/lfi"
+        }
       }
     },
     {
@@ -86,20 +273,87 @@
       "siteOfficiel": "https://www.unenouvelleenergie.fr/notre-programme/",
       "fiche": "https://trouvetoncandidat.fr/programme/david-lisnard/",
       "sources": [
-        { "libelle": "Programme « Réussir une nouvelle ambition française »", "url": "https://www.unenouvelleenergie.fr/notre-programme/", "date": "2026-12-05" },
-        { "libelle": "Fiche Poligraph (405 mesures)", "url": "https://poligraph.fr/elections/presidentielle-2027/candidats/david-lisnard", "date": "2026-11-28" }
+        {
+          "libelle": "Programme « Réussir une nouvelle ambition française »",
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/",
+          "date": "2026-12-05"
+        },
+        {
+          "libelle": "Fiche Poligraph (405 mesures)",
+          "url": "https://poligraph.fr/elections/presidentielle-2027/candidats/david-lisnard",
+          "date": "2026-11-28"
+        }
       ],
       "mesures": {
-        "travail": ["Contrat de travail unique remplaçant CDI et CDD pour les nouveaux emplois", "Charges patronales négatives pour embaucher des allocataires du RSA depuis plus de 2 ans", "Rendre 60 % des économies publiques aux actifs en salaire net"],
-        "retraites": ["Fixer l'âge légal de départ à 65 ans", "Retraite mixte : répartition et part de capitalisation", "Mettre fin aux régimes spéciaux"],
-        "impots": ["80 milliards d'euros d'économies la première année, au moins 200 milliards par an en fin de quinquennat", "Supprimer l'IFI et les droits de succession en ligne directe", "Réduire d'environ 12 % les effectifs publics"],
-        "sante": ["Supprimer les ARS et confier la répartition des moyens aux préfets", "Doubler le nombre d'étudiants en médecine d'ici 2030", "Liberté d'installation des médecins avec conventionnement différencié"],
-        "ecole": ["Hausse de 20 % des rémunérations enseignantes en cinq ans, sous conditions", "Initiation au grec, au latin et à la philosophie dès le primaire"],
-        "immigration": ["Supprimer toute régularisation après une entrée clandestine", "Supprimer l'AME et la remplacer par une aide d'urgence"],
-        "securite": ["Supprimer les réductions de peine automatiques", "Créer un corps de police territoriale ouvert au recrutement externe"],
-        "ecologie": ["Déployer des mini-réacteurs nucléaires", "Fiscalité environnementale à prélèvement total constant et redistribuée"],
-        "europe": ["Négocier un « traité de démocratisation de l'Europe » redéfinissant les compétences", "Permettre un référendum en cas de blocage lié à des règles supranationales"],
-        "institutions": ["Limiter la loi aux principes fondamentaux du droit", "Recentrer le rôle du président sur son statut constitutionnel"]
+        "travail": [
+          "Contrat de travail unique remplaçant CDI et CDD pour les nouveaux emplois",
+          "Charges patronales négatives pour embaucher des allocataires du RSA depuis plus de 2 ans",
+          "Rendre 60 % des économies publiques aux actifs en salaire net"
+        ],
+        "retraites": [
+          "Fixer l'âge légal de départ à 65 ans",
+          "Retraite mixte : répartition et part de capitalisation",
+          "Mettre fin aux régimes spéciaux"
+        ],
+        "impots": [
+          "80 milliards d'euros d'économies la première année, au moins 200 milliards par an en fin de quinquennat",
+          "Supprimer l'IFI et les droits de succession en ligne directe",
+          "Réduire d'environ 12 % les effectifs publics"
+        ],
+        "sante": [
+          "Supprimer les ARS et confier la répartition des moyens aux préfets",
+          "Doubler le nombre d'étudiants en médecine d'ici 2030",
+          "Liberté d'installation des médecins avec conventionnement différencié"
+        ],
+        "ecole": [
+          "Hausse de 20 % des rémunérations enseignantes en cinq ans, sous conditions",
+          "Initiation au grec, au latin et à la philosophie dès le primaire"
+        ],
+        "immigration": [
+          "Supprimer toute régularisation après une entrée clandestine",
+          "Supprimer l'AME et la remplacer par une aide d'urgence"
+        ],
+        "securite": [
+          "Supprimer les réductions de peine automatiques",
+          "Créer un corps de police territoriale ouvert au recrutement externe"
+        ],
+        "ecologie": [
+          "Déployer des mini-réacteurs nucléaires",
+          "Fiscalité environnementale à prélèvement total constant et redistribuée"
+        ],
+        "europe": [
+          "Négocier un « traité de démocratisation de l'Europe » redéfinissant les compétences",
+          "Permettre un référendum en cas de blocage lié à des règles supranationales"
+        ],
+        "institutions": [
+          "Limiter la loi aux principes fondamentaux du droit",
+          "Recentrer le rôle du président sur son statut constitutionnel"
+        ]
+      },
+      "economie": {
+        "annonce": "80 Md€ d'économies la première année, puis au moins 200 Md€ par an en fin de quinquennat, dont 60 % rendus aux actifs en salaire net.",
+        "depenses": [],
+        "baissesImpots": [
+          "Baisse des cotisations pour augmenter le salaire net : 120 Md€/an",
+          "Baisse des impôts de production, à commencer par la C3S : 40 Md€/an",
+          "Suppression de l'IFI et des droits de succession en ligne directe (non chiffrée)"
+        ],
+        "recettes": [],
+        "economies": [
+          "Réduction de la dépense publique, 200 Md€/an annoncés : 38,7 Md€/an retenus (règle des 20 %)",
+          "Fin des prestations non contributives versées à l'étranger ou sans cotisation : 6,4 Md€/an",
+          "Suppression de l'AME : 0,7 Md€/an",
+          "Baisse d'environ 12 % des effectifs publics (non chiffrée séparément)"
+        ],
+        "evaluation": {
+          "cout": 160.0,
+          "financement": 45.1,
+          "solde": -114.9,
+          "deficit2032": 10.3,
+          "dette2032": 145.9,
+          "url": "https://trajectoiresfrance.com/programmes/nouvelle-energie",
+          "note": "Si les 200 Md€ d'économies annoncés étaient retenus en totalité, le solde deviendrait positif."
+        }
       }
     },
     {
@@ -114,21 +368,90 @@
       "siteOfficiel": "https://glucks2027.fr/",
       "fiche": "https://trouvetoncandidat.fr/programme/raphael-glucksmann/",
       "sources": [
-        { "libelle": "Livret « Révolution écologique 2027 »", "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf", "date": "2026-11-09" },
-        { "libelle": "Public Sénat : fiscalité, école, immigration", "url": "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann", "date": "2026-08-24" },
-        { "libelle": "Fiche Poligraph (345 mesures)", "url": "https://poligraph.fr/elections/presidentielle-2027/candidats/raphael-glucksmann", "date": "2026-12-16" }
+        {
+          "libelle": "Livret « Révolution écologique 2027 »",
+          "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+          "date": "2026-11-09"
+        },
+        {
+          "libelle": "Public Sénat : fiscalité, école, immigration",
+          "url": "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann",
+          "date": "2026-08-24"
+        },
+        {
+          "libelle": "Fiche Poligraph (345 mesures)",
+          "url": "https://poligraph.fr/elections/presidentielle-2027/candidats/raphael-glucksmann",
+          "date": "2026-12-16"
+        }
       ],
       "mesures": {
-        "travail": ["Augmenter les salaires nets, financé par une taxe sur le 1 % des plus gros héritages (15 milliards d'euros)", "Chèque énergie de 500 € pour 6 millions de familles et de 200 € pour 10 millions", "Moratoire sur les hausses de taxes sur l'électricité"],
-        "retraites": ["Départ plus tôt pour les carrières hachées et les métiers pénibles, plus tard pour ceux qui le peuvent"],
-        "impots": ["Contribution exceptionnelle des plus hauts patrimoines pour le climat", "Fin des exonérations fiscales sur le kérosène des vols intérieurs", "Doubler le plafond du livret A, rémunéré à 2,5 %"],
+        "travail": [
+          "Augmenter les salaires nets, financé par une taxe sur le 1 % des plus gros héritages (15 milliards d'euros)",
+          "Chèque énergie de 500 € pour 6 millions de familles et de 200 € pour 10 millions",
+          "Moratoire sur les hausses de taxes sur l'électricité"
+        ],
+        "retraites": [
+          "Départ plus tôt pour les carrières hachées et les métiers pénibles, plus tard pour ceux qui le peuvent"
+        ],
+        "impots": [
+          "Contribution exceptionnelle des plus hauts patrimoines pour le climat",
+          "Fin des exonérations fiscales sur le kérosène des vols intérieurs",
+          "Doubler le plafond du livret A, rémunéré à 2,5 %"
+        ],
         "sante": [],
-        "ecole": ["Plan sur cinq ans : salaires des enseignants, effectifs réduits en primaire, rénovation de 4 000 écoles par an", "Service civique obligatoire de dix mois"],
-        "immigration": ["Convention citoyenne tirée au sort sur l'immigration, dont les propositions iraient au Parlement"],
-        "securite": ["Investir 1 milliard d'euros dans la sécurité civile dès juin 2027"],
-        "ecologie": ["Loi de programmation écologique s'imposant aux lois de finances", "Au moins doubler les renouvelables d'ici 2035 et prolonger les réacteurs nucléaires existants", "1 million de pompes à chaleur à 1 € par jour"],
-        "europe": ["Grand emprunt européen pour la transition écologique", "Créer une « CECA de la tech et de l'IA » européenne", "Mettre fin au dumping social et environnemental dans le commerce"],
-        "institutions": ["Déclarer l'état d'urgence écologique et l'inscrire dans la Constitution"]
+        "ecole": [
+          "Plan sur cinq ans : salaires des enseignants, effectifs réduits en primaire, rénovation de 4 000 écoles par an",
+          "Service civique obligatoire de dix mois"
+        ],
+        "immigration": [
+          "Convention citoyenne tirée au sort sur l'immigration, dont les propositions iraient au Parlement"
+        ],
+        "securite": [
+          "Investir 1 milliard d'euros dans la sécurité civile dès juin 2027"
+        ],
+        "ecologie": [
+          "Loi de programmation écologique s'imposant aux lois de finances",
+          "Au moins doubler les renouvelables d'ici 2035 et prolonger les réacteurs nucléaires existants",
+          "1 million de pompes à chaleur à 1 € par jour"
+        ],
+        "europe": [
+          "Grand emprunt européen pour la transition écologique",
+          "Créer une « CECA de la tech et de l'IA » européenne",
+          "Mettre fin au dumping social et environnemental dans le commerce"
+        ],
+        "institutions": [
+          "Déclarer l'état d'urgence écologique et l'inscrire dans la Constitution"
+        ]
+      },
+      "economie": {
+        "annonce": "200 Md€ d'investissements écologiques sur le quinquennat, financés en partie par une contribution exceptionnelle de 50 Md€ sur les plus hauts patrimoines et par un grand emprunt européen.",
+        "depenses": [
+          "Plan de 200 Md€ pour sortir des énergies fossiles : 40 à 66,7 Md€/an",
+          "Abrogation de la réforme des retraites de 2023 : 14,1 Md€/an",
+          "Sécurité civile : 1 Md€",
+          "Plan contre les violences : 1 Md€"
+        ],
+        "baissesImpots": [
+          "Baisse des prélèvements sur les salaires : 15 Md€/an"
+        ],
+        "recettes": [
+          "Taxe sur les méga-héritages : 15 Md€/an",
+          "Impôt plancher de 2 % sur les patrimoines de plus de 100 M€ : 5 Md€/an",
+          "Taxe sur les superprofits des énergéticiens : 2 Md€/an",
+          "Contribution climat exceptionnelle sur les plus hauts patrimoines : 50 Md€ au total"
+        ],
+        "economies": [
+          "2,3 à 3 Md€ annoncés, non retenus faute de détail"
+        ],
+        "evaluation": {
+          "cout": 95.8,
+          "financement": 22.0,
+          "solde": -73.8,
+          "deficit2032": 8.6,
+          "dette2032": 140.5,
+          "url": "https://trajectoiresfrance.com/programmes/place-publique",
+          "note": "Une partie du financement annoncé passe par l'Union européenne et ne figure pas dans les comptes publics français."
+        }
       }
     },
     {
@@ -143,20 +466,93 @@
       "siteOfficiel": "https://www.edouardphilippe.fr/programme",
       "fiche": "https://trouvetoncandidat.fr/programme/edouard-philippe/",
       "sources": [
-        { "libelle": "Programme, volet travail et comptes publics", "url": "https://www.edouardphilippe.fr/programme", "date": "2026-11-18" },
-        { "libelle": "Euronews : immigration, retraites, Ukraine", "url": "https://fr.euronews.com/2026/11/18/immigration-retraites-ukraine-edouard-philippe-devoile-les-grandes-lignes-de-son-programme", "date": "2026-11-18" }
+        {
+          "libelle": "Programme, volet travail et comptes publics",
+          "url": "https://www.edouardphilippe.fr/programme",
+          "date": "2026-11-18"
+        },
+        {
+          "libelle": "Euronews : immigration, retraites, Ukraine",
+          "url": "https://fr.euronews.com/2026/11/18/immigration-retraites-ukraine-edouard-philippe-devoile-les-grandes-lignes-de-son-programme",
+          "date": "2026-11-18"
+        }
       ],
       "mesures": {
-        "travail": ["Exonérer d'impôt et de cotisations salariales les heures au-delà de 35 heures", "Trois jours de carence pour tous contre les abus d'arrêts maladie", "Cumul intégral de l'AAH et d'un revenu d'activité pendant un an"],
-        "retraites": ["Départ à 65 ans avec 45 ans de cotisation", "Généraliser la capitalisation collective à tous les salariés", "500 € versés par l'État sur un plan d'épargne retraite au premier emploi"],
-        "impots": ["Baisser les impôts de production de 50 milliards d'euros", "Ramener le déficit sous 2,5 % du PIB et adopter une règle d'or par référendum", "Supprimer 250 000 postes de fonctionnaires sur le quinquennat"],
-        "sante": ["Nouvelles obligations vaccinales, dont le HPV", "Nutri-Score obligatoire sur tous les produits", "Chaque médecin déployé une semaine par an là où il manque"],
-        "ecole": ["Hausse de 20 % du salaire moyen des enseignants", "Soutien scolaire universel et gratuit", "Réduire les effectifs en maternelle"],
-        "immigration": ["Réduire l'immigration de moitié pour revenir au niveau d'avant 2010", "Durcir les règles de l'asile", "Instaurer un « verrou Schengen »"],
-        "securite": ["Déclarer un état d'urgence contre le narcotrafic", "Prélever les amendes directement sur les prestations sociales"],
-        "ecologie": ["Soutenir le véhicule électrique d'occasion", "Rénover et adapter les bâtiments publics à la chaleur"],
-        "europe": ["Renouveler le soutien à l'Ukraine et renforcer la défense européenne", "Prix du carbone aux frontières européennes"],
-        "institutions": ["Plus de liberté pour les collectivités territoriales", "Regrouper ou privatiser les agences de l'État qui se chevauchent"]
+        "travail": [
+          "Exonérer d'impôt et de cotisations salariales les heures au-delà de 35 heures",
+          "Trois jours de carence pour tous contre les abus d'arrêts maladie",
+          "Cumul intégral de l'AAH et d'un revenu d'activité pendant un an"
+        ],
+        "retraites": [
+          "Départ à 65 ans avec 45 ans de cotisation",
+          "Généraliser la capitalisation collective à tous les salariés",
+          "500 € versés par l'État sur un plan d'épargne retraite au premier emploi"
+        ],
+        "impots": [
+          "Baisser les impôts de production de 50 milliards d'euros",
+          "Ramener le déficit sous 2,5 % du PIB et adopter une règle d'or par référendum",
+          "Supprimer 250 000 postes de fonctionnaires sur le quinquennat"
+        ],
+        "sante": [
+          "Nouvelles obligations vaccinales, dont le HPV",
+          "Nutri-Score obligatoire sur tous les produits",
+          "Chaque médecin déployé une semaine par an là où il manque"
+        ],
+        "ecole": [
+          "Hausse de 20 % du salaire moyen des enseignants",
+          "Soutien scolaire universel et gratuit",
+          "Réduire les effectifs en maternelle"
+        ],
+        "immigration": [
+          "Réduire l'immigration de moitié pour revenir au niveau d'avant 2010",
+          "Durcir les règles de l'asile",
+          "Instaurer un « verrou Schengen »"
+        ],
+        "securite": [
+          "Déclarer un état d'urgence contre le narcotrafic",
+          "Prélever les amendes directement sur les prestations sociales"
+        ],
+        "ecologie": [
+          "Soutenir le véhicule électrique d'occasion",
+          "Rénover et adapter les bâtiments publics à la chaleur"
+        ],
+        "europe": [
+          "Renouveler le soutien à l'Ukraine et renforcer la défense européenne",
+          "Prix du carbone aux frontières européennes"
+        ],
+        "institutions": [
+          "Plus de liberté pour les collectivités territoriales",
+          "Regrouper ou privatiser les agences de l'État qui se chevauchent"
+        ]
+      },
+      "economie": {
+        "annonce": "Déficit ramené sous 2,5 % du PIB en fin de quinquennat, avec près de 150 Md€ d'économies et un pacte fiscal avec les entreprises.",
+        "depenses": [
+          "Fonds d'adaptation au climat : 2 Md€/an",
+          "Allocation familiale unique dès le premier enfant : 350 €/mois (non chiffrée au total)",
+          "500 € versés par l'État au premier emploi sur un plan d'épargne retraite"
+        ],
+        "baissesImpots": [
+          "Baisse des impôts de production : 50 Md€/an",
+          "Heures au-delà de 35 h exonérées d'impôt et de cotisations salariales",
+          "Réduction d'impôt de 3 000 €/an pour les familles actives avec jeunes enfants"
+        ],
+        "recettes": [],
+        "economies": [
+          "Retraite à 65 ans et 45 ans de cotisation : 30 Md€/an",
+          "Baisse de 50 Md€ des aides aux entreprises : 10 Md€/an retenus",
+          "Part non détaillée du plan de 150 Md€ : 14 Md€/an retenus",
+          "250 000 postes de fonctionnaires en moins (non chiffrés séparément)"
+        ],
+        "evaluation": {
+          "cout": 50.0,
+          "financement": 54.0,
+          "solde": 4.0,
+          "deficit2032": 7.6,
+          "dette2032": 141.4,
+          "url": "https://trajectoiresfrance.com/programmes/horizons",
+          "note": "Seules 4 mesures sur 31 sont chiffrées : le solde va de −40 à +48 Md€ selon les hypothèses."
+        }
       }
     },
     {
@@ -171,20 +567,91 @@
       "siteOfficiel": "https://attalpresident.fr/",
       "fiche": "https://trouvetoncandidat.fr/programme/gabriel-attal/",
       "sources": [
-        { "libelle": "Programme sur le site de campagne", "url": "https://attalpresident.fr/programme", "date": "2026-12-11" },
-        { "libelle": "« Droit au brut » (CSG)", "url": "https://attalpresident.fr/actualites/gabriel-attal-manche-droit-au-brut", "date": "2026-12-10" }
+        {
+          "libelle": "Programme sur le site de campagne",
+          "url": "https://attalpresident.fr/programme",
+          "date": "2026-12-11"
+        },
+        {
+          "libelle": "« Droit au brut » (CSG)",
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-manche-droit-au-brut",
+          "date": "2026-12-10"
+        }
       ],
       "mesures": {
-        "travail": ["Supprimer la CSG sur les salaires sous 3 000 € bruts, jusqu'à 270 € nets de plus par mois", "Augmenter les salaires de 50 % en dix ans", "Diviser par deux les accidents du travail en dix ans"],
-        "retraites": ["Supprimer l'âge légal au profit d'une durée de cotisation", "Système universel en trois régimes : fonctionnaires, salariés, indépendants", "Introduire un pilier de capitalisation"],
-        "impots": ["Aucune hausse d'impôts sur le quinquennat", "Viser 150 milliards d'euros d'économies", "Loi de programmation économique, fiscale et énergétique sur dix ans"],
-        "sante": ["Réponse médicale en 48 heures pour chaque Français", "Vaccination HPV obligatoire au collège", "Généraliser le dépistage du cancer du poumon d'ici 2030"],
-        "ecole": ["+200 € nets par mois pour les professeurs dès la rentrée 2027, jusqu'à 500 € en milieu de carrière", "Groupes de niveau au collège dès 2027", "Rétablir le redoublement et un certificat d'études en fin de CM2"],
-        "immigration": ["Inscrire une « préférence travail » dans la Constitution", "Exclure toute régularisation massive décidée seul dans l'espace Schengen"],
-        "securite": ["Juger les crimes sur mineurs en moins de trois mois", "Supprimer les réductions de peine automatiques"],
-        "ecologie": ["Plan « Messmer II » avec six EPR2 supplémentaires, neutralité carbone en 2050", "Voiture électrique française à 10 000 €"],
-        "europe": ["Bâtir les « États-Unis d'Europe » avec un référendum paneuropéen", "Poursuivre le soutien à l'Ukraine et l'effort pour les armées"],
-        "institutions": ["Une journée référendaire par an", "Réforme institutionnelle soumise à référendum"]
+        "travail": [
+          "Supprimer la CSG sur les salaires sous 3 000 € bruts, jusqu'à 270 € nets de plus par mois",
+          "Augmenter les salaires de 50 % en dix ans",
+          "Diviser par deux les accidents du travail en dix ans"
+        ],
+        "retraites": [
+          "Supprimer l'âge légal au profit d'une durée de cotisation",
+          "Système universel en trois régimes : fonctionnaires, salariés, indépendants",
+          "Introduire un pilier de capitalisation"
+        ],
+        "impots": [
+          "Aucune hausse d'impôts sur le quinquennat",
+          "Viser 150 milliards d'euros d'économies",
+          "Loi de programmation économique, fiscale et énergétique sur dix ans"
+        ],
+        "sante": [
+          "Réponse médicale en 48 heures pour chaque Français",
+          "Vaccination HPV obligatoire au collège",
+          "Généraliser le dépistage du cancer du poumon d'ici 2030"
+        ],
+        "ecole": [
+          "+200 € nets par mois pour les professeurs dès la rentrée 2027, jusqu'à 500 € en milieu de carrière",
+          "Groupes de niveau au collège dès 2027",
+          "Rétablir le redoublement et un certificat d'études en fin de CM2"
+        ],
+        "immigration": [
+          "Inscrire une « préférence travail » dans la Constitution",
+          "Exclure toute régularisation massive décidée seul dans l'espace Schengen"
+        ],
+        "securite": [
+          "Juger les crimes sur mineurs en moins de trois mois",
+          "Supprimer les réductions de peine automatiques"
+        ],
+        "ecologie": [
+          "Plan « Messmer II » avec six EPR2 supplémentaires, neutralité carbone en 2050",
+          "Voiture électrique française à 10 000 €"
+        ],
+        "europe": [
+          "Bâtir les « États-Unis d'Europe » avec un référendum paneuropéen",
+          "Poursuivre le soutien à l'Ukraine et l'effort pour les armées"
+        ],
+        "institutions": [
+          "Une journée référendaire par an",
+          "Réforme institutionnelle soumise à référendum"
+        ]
+      },
+      "economie": {
+        "annonce": "Aucune hausse d'impôts, 120 à 150 Md€ d'économies dont 20 Md€ dès 2027, et un déficit sous 3 % du PIB avant 2032.",
+        "depenses": [
+          "Plan IA et informatique quantique (200 Md€ d'ici 2040) : 7,7 Md€/an",
+          "1 000 € versés à chaque naissance : 0,7 Md€/an",
+          "+200 à 500 € nets par mois pour les professeurs (non chiffré)",
+          "Fonds pour l'industrie : 1 Md€/an"
+        ],
+        "baissesImpots": [
+          "Suppression de la CSG sur les salaires sous 3 000 € bruts (non chiffrée par l'évaluation)"
+        ],
+        "recettes": [],
+        "economies": [
+          "Plan d'économies de 120 à 150 Md€ : 24,9 Md€/an retenus (règle des 20 %)",
+          "« Année blanche » sur les prestations : 10 Md€/an",
+          "100 000 postes publics en moins : 7 Md€/an",
+          "Réforme de l'assurance chômage : 4,3 à 5 Md€/an"
+        ],
+        "evaluation": {
+          "cout": 8.4,
+          "financement": 46.2,
+          "solde": 37.8,
+          "deficit2032": 6.4,
+          "dette2032": 136.3,
+          "url": "https://trajectoiresfrance.com/programmes/renaissance",
+          "note": "La suppression de la CSG sur les salaires, mesure phare, n'est pas chiffrée dans cette évaluation : son coût réduirait fortement le solde."
+        }
       }
     },
     {
@@ -199,20 +666,89 @@
       "siteOfficiel": "https://avecretailleau.fr/",
       "fiche": "https://trouvetoncandidat.fr/programme/bruno-retailleau/",
       "sources": [
-        { "libelle": "Livret « Travail gagnant »", "url": "https://republicains.fr/", "date": "2026-11-11" },
-        { "libelle": "Le Club des juristes : droit du sol par référendum", "url": "https://www.leclubdesjuristes.com/en-bref/presidentielle-2027-bruno-retailleau-veut-supprimer-le-droit-du-sol-par-referendum-17273/", "date": "2026-09-09" }
+        {
+          "libelle": "Livret « Travail gagnant »",
+          "url": "https://republicains.fr/",
+          "date": "2026-11-11"
+        },
+        {
+          "libelle": "Le Club des juristes : droit du sol par référendum",
+          "url": "https://www.leclubdesjuristes.com/en-bref/presidentielle-2027-bruno-retailleau-veut-supprimer-le-droit-du-sol-par-referendum-17273/",
+          "date": "2026-09-09"
+        }
       ],
       "mesures": {
-        "travail": ["Plafonner les aides sociales à 70 % du SMIC net par adulte (hors handicap, dépendance, vieillesse)", "Refonder le droit du travail sur 50 principes, le reste relevant de la négociation", "Rendre 30 milliards d'euros, moitié aux salariés, moitié aux entreprises"],
-        "retraites": ["Départ possible à 63 ans avec décote, taux plein à 65 ans", "Compte retraite individuel alimenté par 1 % du salaire"],
-        "impots": ["Plan d'économies de près de 200 milliards d'euros", "Réduire de 40 milliards le « handicap fiscal » des entreprises dès le début du quinquennat", "Mobiliser l'équivalent de 250 000 agents grâce à l'IA"],
-        "sante": ["Proportionner les droits à l'assurance maladie à la durée de cotisation"],
-        "ecole": ["Faire de l'anglais une priorité nationale", "Confier les lycées professionnels aux régions"],
-        "immigration": ["Supprimer le droit du sol par référendum", "Réviser la Constitution pour permettre des référendums sur l'immigration", "Envisager de dénoncer la CEDH en dernier recours"],
-        "securite": ["Peines aggravées pour les agressions de professeurs", "Liste noire nationale des fraudeurs et IA anti-fraude"],
-        "ecologie": ["Faciliter la réutilisation des friches (crédit d'impôt de 30 % sur la dépollution)"],
-        "europe": ["Ajouter à la CEDH un texte spécifique à l'immigration", "Quitter certains traités en dernier recours"],
-        "institutions": ["Référendum dès l'automne 2027 sur un pacte constitutionnel", "Permettre la consultation du peuple sur tout sujet législatif"]
+        "travail": [
+          "Plafonner les aides sociales à 70 % du SMIC net par adulte (hors handicap, dépendance, vieillesse)",
+          "Refonder le droit du travail sur 50 principes, le reste relevant de la négociation",
+          "Rendre 30 milliards d'euros, moitié aux salariés, moitié aux entreprises"
+        ],
+        "retraites": [
+          "Départ possible à 63 ans avec décote, taux plein à 65 ans",
+          "Compte retraite individuel alimenté par 1 % du salaire"
+        ],
+        "impots": [
+          "Plan d'économies de près de 200 milliards d'euros",
+          "Réduire de 40 milliards le « handicap fiscal » des entreprises dès le début du quinquennat",
+          "Mobiliser l'équivalent de 250 000 agents grâce à l'IA"
+        ],
+        "sante": [
+          "Proportionner les droits à l'assurance maladie à la durée de cotisation"
+        ],
+        "ecole": [
+          "Faire de l'anglais une priorité nationale",
+          "Confier les lycées professionnels aux régions"
+        ],
+        "immigration": [
+          "Supprimer le droit du sol par référendum",
+          "Réviser la Constitution pour permettre des référendums sur l'immigration",
+          "Envisager de dénoncer la CEDH en dernier recours"
+        ],
+        "securite": [
+          "Peines aggravées pour les agressions de professeurs",
+          "Liste noire nationale des fraudeurs et IA anti-fraude"
+        ],
+        "ecologie": [
+          "Faciliter la réutilisation des friches (crédit d'impôt de 30 % sur la dépollution)"
+        ],
+        "europe": [
+          "Ajouter à la CEDH un texte spécifique à l'immigration",
+          "Quitter certains traités en dernier recours"
+        ],
+        "institutions": [
+          "Référendum dès l'automne 2027 sur un pacte constitutionnel",
+          "Permettre la consultation du peuple sur tout sujet législatif"
+        ]
+      },
+      "economie": {
+        "annonce": "197 Md€ d'économies d'ici 2032, dont 146 Md€ pour réduire le déficit et 51 Md€ rendus aux ménages et aux entreprises.",
+        "depenses": [
+          "Abondement du CPF pour les PME et demandeurs d'emploi : environ 1 Md€",
+          "Fonds IA à Bpifrance et centres de données : environ 2 Md€",
+          "Revenu familial de 240 €/mois par enfant (non chiffré)"
+        ],
+        "baissesImpots": [
+          "30 Md€ rendus aux entreprises (impôts de production)",
+          "21 Md€ rendus aux ménages (cotisations, impôts, électricité)"
+        ],
+        "recettes": [],
+        "economies": [
+          "Réforme des retraites (départ à 63-65 ans) : 42 Md€/an",
+          "Assurance chômage et aides plafonnées à 70 % du SMIC : 30 Md€/an",
+          "Non-remplacement de 400 000 départs d'agents publics : 25 Md€/an",
+          "Énergies renouvelables, aide au développement, culture, emplois aidés : 23 Md€/an",
+          "Budget « base zéro » des crédits d'intervention : 11,5 Md€/an",
+          "Immigration : 10 Md€/an"
+        ],
+        "evaluation": {
+          "cout": 51.0,
+          "financement": 188.6,
+          "solde": 137.6,
+          "deficit2032": 3.8,
+          "dette2032": 130.9,
+          "url": "https://trajectoiresfrance.com/programmes/lr",
+          "note": "Plusieurs lignes peuvent se recouper (double comptage possible) et les chiffres viennent surtout de la presse, faute de document complet."
+        }
       }
     },
     {
@@ -227,19 +763,76 @@
       "siteOfficiel": "https://www.fabienroussel2027.fr/",
       "fiche": "https://trouvetoncandidat.fr/programme/fabien-roussel/",
       "sources": [
-        { "libelle": "Site de campagne", "url": "https://www.fabienroussel2027.fr/", "date": "2026-12-11" }
+        {
+          "libelle": "Site de campagne",
+          "url": "https://www.fabienroussel2027.fr/",
+          "date": "2026-12-11"
+        }
       ],
       "mesures": {
-        "travail": ["Porter le SMIC à 2 200 € bruts", "Indexer salaires et retraites sur l'inflation", "Garantir l'égalité salariale femmes-hommes"],
-        "retraites": ["Retraite à 60 ans", "Taux de remplacement net de 75 %", "Revaloriser les petites retraites"],
-        "impots": ["Récupérer 5 milliards d'euros sur les aides publiques aux entreprises", "Renforcer la lutte contre la fraude fiscale"],
-        "sante": ["Recruter 100 000 personnels de santé", "Plafonner les tarifs des EHPAD, y compris privés", "Financer l'autonomie à 100 % par la Sécurité sociale"],
-        "ecole": ["Recruter 90 000 enseignants", "Créer 300 000 places dans l'enseignement supérieur", "Abroger Parcoursup et MonMaster"],
-        "immigration": ["Titre de séjour pour les étrangers hébergés en situation administrative précaire"],
-        "securite": ["Rétablir la police de proximité", "Recruter 21 000 sapeurs-pompiers professionnels"],
-        "ecologie": ["Plafonner le litre de carburant à 1,60 €", "Baisser de 30 % les prix du gaz et de l'électricité"],
-        "europe": ["Sortir de l'OTAN", "Geler les budgets militaires", "Peser pour un accord de paix rapide en Ukraine"],
-        "institutions": ["Associer agents, usagers et élus à la définition des services publics"]
+        "travail": [
+          "Porter le SMIC à 2 200 € bruts",
+          "Indexer salaires et retraites sur l'inflation",
+          "Garantir l'égalité salariale femmes-hommes"
+        ],
+        "retraites": [
+          "Retraite à 60 ans",
+          "Taux de remplacement net de 75 %",
+          "Revaloriser les petites retraites"
+        ],
+        "impots": [
+          "Récupérer 5 milliards d'euros sur les aides publiques aux entreprises",
+          "Renforcer la lutte contre la fraude fiscale"
+        ],
+        "sante": [
+          "Recruter 100 000 personnels de santé",
+          "Plafonner les tarifs des EHPAD, y compris privés",
+          "Financer l'autonomie à 100 % par la Sécurité sociale"
+        ],
+        "ecole": [
+          "Recruter 90 000 enseignants",
+          "Créer 300 000 places dans l'enseignement supérieur",
+          "Abroger Parcoursup et MonMaster"
+        ],
+        "immigration": [
+          "Titre de séjour pour les étrangers hébergés en situation administrative précaire"
+        ],
+        "securite": [
+          "Rétablir la police de proximité",
+          "Recruter 21 000 sapeurs-pompiers professionnels"
+        ],
+        "ecologie": [
+          "Plafonner le litre de carburant à 1,60 €",
+          "Baisser de 30 % les prix du gaz et de l'électricité"
+        ],
+        "europe": [
+          "Sortir de l'OTAN",
+          "Geler les budgets militaires",
+          "Peser pour un accord de paix rapide en Ukraine"
+        ],
+        "institutions": [
+          "Associer agents, usagers et élus à la définition des services publics"
+        ]
+      },
+      "economie": {
+        "annonce": "Plan d'investissement de 500 Md€ sur cinq ans (salaires, logement, nucléaire, services publics), financé notamment par des prêts à taux zéro et une nationalisation partielle des banques (pacte présenté en août 2025).",
+        "annonceSource": "https://www.parlons-politique.fr/actualite-nationale/pcf-le-pacte-de-fabien-roussel-pour-la-france-500-milliards-en-5-ans-nationalisations-bancaires-200-000-logements-an-baisse-du-prix-de-lelectricite_2156/",
+        "depenses": [
+          "Plan d'investissement : 500 Md€ sur cinq ans",
+          "Recrutement de 90 000 enseignants et de 100 000 soignants (non chiffré)",
+          "Rénovation des logements : 5 Md€/an de plus"
+        ],
+        "baissesImpots": [
+          "Baisse de 30 % des prix du gaz et de l'électricité (non chiffrée)"
+        ],
+        "recettes": [
+          "Reprise de 5 Md€ sur les aides publiques aux entreprises",
+          "Lutte contre la fraude fiscale (non chiffrée)"
+        ],
+        "economies": [
+          "Transfert de 3,5 Md€ du budget de la défense vers l'école"
+        ],
+        "evaluation": null
       }
     },
     {
@@ -254,19 +847,80 @@
       "siteOfficiel": "https://www.dupontaignan.fr/",
       "fiche": "https://trouvetoncandidat.fr/programme/nicolas-dupont-aignan/",
       "sources": [
-        { "libelle": "Livret « Économie »", "url": "https://www.dupontaignan.fr/", "date": "2026-11-12" }
+        {
+          "libelle": "Livret « Économie »",
+          "url": "https://www.dupontaignan.fr/",
+          "date": "2026-11-12"
+        }
       ],
       "mesures": {
-        "travail": ["SMIC à 1 600 € nets", "« Participation gaullienne » : baisse de l'impôt sur les sociétés selon l'actionnariat salarié"],
-        "retraites": ["Rétablir le cumul emploi-retraite entre 62 et 67 ans", "Réindexer les pensions sur l'inflation", "Capital de 10 000 € bloqué jusqu'à la retraite pour chaque nouveau-né"],
-        "impots": ["Économiser 20 milliards d'euros par an contre la fraude sociale", "TVA à zéro sur 50 produits de première nécessité"],
-        "sante": ["Hôpital à moins de 45 minutes en voiture pour chacun", "Baisser les cotisations des médecins qui s'installent dans les déserts médicaux"],
-        "ecole": ["Formation qualifiante menant à un emploi pour chaque jeune sans diplôme", "Recherche portée à 3 % du PIB dès 2029"],
-        "immigration": ["Supprimer l'AME", "Conditionner les aides sociales non contributives à 5 ans de résidence"],
-        "securite": ["Limiter le sursis sans incarcération à deux condamnations", "Priorité à la lutte contre le crime organisé"],
-        "ecologie": ["Supprimer les aides publiques à l'éolien et au solaire (10 milliards d'euros)", "Baisser de 40 centimes le prix des carburants"],
-        "europe": ["Mettre fin aux aides à l'Ukraine", "Protectionnisme « intelligent » et renégociation des accords de libre-échange"],
-        "institutions": ["Supprimer les régions et le CESE"]
+        "travail": [
+          "SMIC à 1 600 € nets",
+          "« Participation gaullienne » : baisse de l'impôt sur les sociétés selon l'actionnariat salarié"
+        ],
+        "retraites": [
+          "Rétablir le cumul emploi-retraite entre 62 et 67 ans",
+          "Réindexer les pensions sur l'inflation",
+          "Capital de 10 000 € bloqué jusqu'à la retraite pour chaque nouveau-né"
+        ],
+        "impots": [
+          "Économiser 20 milliards d'euros par an contre la fraude sociale",
+          "TVA à zéro sur 50 produits de première nécessité"
+        ],
+        "sante": [
+          "Hôpital à moins de 45 minutes en voiture pour chacun",
+          "Baisser les cotisations des médecins qui s'installent dans les déserts médicaux"
+        ],
+        "ecole": [
+          "Formation qualifiante menant à un emploi pour chaque jeune sans diplôme",
+          "Recherche portée à 3 % du PIB dès 2029"
+        ],
+        "immigration": [
+          "Supprimer l'AME",
+          "Conditionner les aides sociales non contributives à 5 ans de résidence"
+        ],
+        "securite": [
+          "Limiter le sursis sans incarcération à deux condamnations",
+          "Priorité à la lutte contre le crime organisé"
+        ],
+        "ecologie": [
+          "Supprimer les aides publiques à l'éolien et au solaire (10 milliards d'euros)",
+          "Baisser de 40 centimes le prix des carburants"
+        ],
+        "europe": [
+          "Mettre fin aux aides à l'Ukraine",
+          "Protectionnisme « intelligent » et renégociation des accords de libre-échange"
+        ],
+        "institutions": [
+          "Supprimer les régions et le CESE"
+        ]
+      },
+      "economie": {
+        "annonce": "Projet économique présenté le 12 novembre 2026, financé par la lutte contre les fraudes et des économies sur l'immigration, l'UE et les agences.",
+        "depenses": [
+          "Fonds de relocalisation : 4 Md€/an",
+          "« Participation gaullienne » : 1 Md€",
+          "SMIC à 1 600 € nets (non chiffré)"
+        ],
+        "baissesImpots": [
+          "Baisse de 40 centimes du prix des carburants (dont 4 Md€ de TVA)",
+          "TVA à zéro sur 50 produits de première nécessité (non chiffrée)"
+        ],
+        "recettes": [
+          "Lutte contre la fraude fiscale : 20 Md€",
+          "Taxation des multinationales : 10 Md€",
+          "Taxe sur les données : 5 Md€",
+          "Droits anti-dumping : 5 Md€"
+        ],
+        "economies": [
+          "Lutte contre la fraude sociale : 20 Md€/an",
+          "Agences de l'État : 20 Md€/an après trois ans",
+          "Aides à l'éolien et au solaire : 10 Md€",
+          "Subventions aux associations : 10 Md€",
+          "Fin des aides à l'Ukraine : 7 Md€/an",
+          "Immigration : 5 Md€/an"
+        ],
+        "evaluation": null
       }
     },
     {
@@ -281,20 +935,85 @@
       "siteOfficiel": "https://www.ericzemmour.fr/priorites",
       "fiche": "https://trouvetoncandidat.fr/programme/eric-zemmour/",
       "sources": [
-        { "libelle": "Priorités sur le site de campagne", "url": "https://www.ericzemmour.fr/priorites", "date": "2026-11-11" },
-        { "libelle": "Budget 2027", "url": "https://www.budget2027.fr/", "date": "2026-12-09" }
+        {
+          "libelle": "Priorités sur le site de campagne",
+          "url": "https://www.ericzemmour.fr/priorites",
+          "date": "2026-11-11"
+        },
+        {
+          "libelle": "Budget 2027",
+          "url": "https://www.budget2027.fr/",
+          "date": "2026-12-09"
+        }
       ],
       "mesures": {
-        "travail": ["Supprimer la CSG pour augmenter de 10 % les revenus des actifs", "Limiter le RSA à trois ans"],
-        "retraites": ["Âge légal à 64 ans à l'horizon 2030 (position de 2022)", "Supprimer les cotisations retraite en cumul emploi-retraite"],
-        "impots": ["Supprimer 800 000 postes d'agents publics", "Supprimer les droits de succession et l'impôt sur la fortune"],
-        "sante": ["Garde obligatoire des médecins sur tout le territoire", "Redonner le pouvoir aux soignants à l'hôpital"],
-        "ecole": ["Mettre fin au collège unique", "Examens exigeants à chaque cycle"],
-        "immigration": ["Réserver les prestations sociales non contributives aux Français", "Supprimer l'AME"],
-        "securite": ["Peines planchers", "Retirer les aides sociales aux délinquants et criminels"],
-        "ecologie": ["Mettre fin au soutien public aux énergies renouvelables", "Investir dans le retraitement des déchets nucléaires à La Hague"],
-        "europe": ["Revenir au budget européen d'avant le Covid", "Supprimer l'aide publique au développement"],
-        "institutions": ["Créer un haut-commissariat à la simplification administrative"]
+        "travail": [
+          "Supprimer la CSG pour augmenter de 10 % les revenus des actifs",
+          "Limiter le RSA à trois ans"
+        ],
+        "retraites": [
+          "Âge légal à 64 ans à l'horizon 2030 (position de 2022)",
+          "Supprimer les cotisations retraite en cumul emploi-retraite"
+        ],
+        "impots": [
+          "Supprimer 800 000 postes d'agents publics",
+          "Supprimer les droits de succession et l'impôt sur la fortune"
+        ],
+        "sante": [
+          "Garde obligatoire des médecins sur tout le territoire",
+          "Redonner le pouvoir aux soignants à l'hôpital"
+        ],
+        "ecole": [
+          "Mettre fin au collège unique",
+          "Examens exigeants à chaque cycle"
+        ],
+        "immigration": [
+          "Réserver les prestations sociales non contributives aux Français",
+          "Supprimer l'AME"
+        ],
+        "securite": [
+          "Peines planchers",
+          "Retirer les aides sociales aux délinquants et criminels"
+        ],
+        "ecologie": [
+          "Mettre fin au soutien public aux énergies renouvelables",
+          "Investir dans le retraitement des déchets nucléaires à La Hague"
+        ],
+        "europe": [
+          "Revenir au budget européen d'avant le Covid",
+          "Supprimer l'aide publique au développement"
+        ],
+        "institutions": [
+          "Créer un haut-commissariat à la simplification administrative"
+        ]
+      },
+      "economie": {
+        "annonce": "Plan de 140 Md€ d'économies, suppression de la CSG sur les revenus d'activité et des droits de succession (site budget2027.fr).",
+        "depenses": [],
+        "baissesImpots": [
+          "Suppression de la CSG sur les revenus d'activité : 87 Md€/an",
+          "Suppression des droits de succession : 16 Md€/an",
+          "Accise sur les carburants baissée d'un tiers : 12 Md€/an"
+        ],
+        "recettes": [
+          "Hausse du coût des visas : 0,7 Md€/an"
+        ],
+        "economies": [
+          "800 000 postes de fonctionnaires en moins : 40 Md€/an",
+          "Suppression d'agences et de structures : 15,5 Md€/an",
+          "Contribution à l'UE ramenée au niveau d'avant le Covid : 14 Md€/an",
+          "Suppression de l'aide publique au développement : 14 Md€/an",
+          "Prestations non contributives réservées aux Français : 8,5 Md€/an"
+        ],
+        "evaluation": {
+          "cout": 115.0,
+          "financement": 132.5,
+          "solde": 17.4,
+          "deficit2032": 7.4,
+          "dette2032": 141.9,
+          "url": "https://trajectoiresfrance.com/programmes/reconquete",
+          "note": "Le programme écrit n'existe pas encore : les chiffres viennent surtout de déclarations."
+        }
       }
     },
     {
@@ -309,20 +1028,52 @@
       "siteOfficiel": "https://www.nathalie-arthaud.info/",
       "fiche": "https://trouvetoncandidat.fr/programme/nathalie-arthaud/",
       "sources": [
-        { "libelle": "Dépliant de campagne", "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf", "date": "2026-11-04" },
-        { "libelle": "Discours du meeting du 26 septembre 2026", "url": "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html", "date": "2026-09-29" }
+        {
+          "libelle": "Dépliant de campagne",
+          "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+          "date": "2026-11-04"
+        },
+        {
+          "libelle": "Discours du meeting du 26 septembre 2026",
+          "url": "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html",
+          "date": "2026-09-29"
+        }
       ],
       "mesures": {
-        "travail": ["SMIC à 2 200 € nets et hausse de 400 à 500 € de tous les salaires", "Indexer les salaires et les pensions sur la hausse réelle des prix", "Répartir le travail entre tous sans baisse de salaire"],
+        "travail": [
+          "SMIC à 2 200 € nets et hausse de 400 à 500 € de tous les salaires",
+          "Indexer les salaires et les pensions sur la hausse réelle des prix",
+          "Répartir le travail entre tous sans baisse de salaire"
+        ],
         "retraites": [],
-        "impots": ["Supprimer le secret commercial et bancaire", "Réquisitionner les profits des grandes entreprises pour les services publics"],
+        "impots": [
+          "Supprimer le secret commercial et bancaire",
+          "Réquisitionner les profits des grandes entreprises pour les services publics"
+        ],
         "sante": [],
         "ecole": [],
-        "immigration": ["Régulariser tous les sans-papiers", "Liberté de circulation et d'installation"],
+        "immigration": [
+          "Régulariser tous les sans-papiers",
+          "Liberté de circulation et d'installation"
+        ],
         "securite": [],
-        "ecologie": ["Retirer aux groupes privés la direction de l'industrie et des transports"],
+        "ecologie": [
+          "Retirer aux groupes privés la direction de l'industrie et des transports"
+        ],
         "europe": [],
         "institutions": []
+      },
+      "economie": {
+        "annonce": "Pas de chiffrage budgétaire : Lutte ouvrière propose de prendre sur les profits des grandes entreprises pour financer salaires et services publics.",
+        "depenses": [
+          "SMIC à 2 200 € nets et hausse de 400 à 500 € de tous les salaires (à la charge des entreprises)"
+        ],
+        "baissesImpots": [],
+        "recettes": [
+          "Réquisition des profits des grandes entreprises pour les services publics (non chiffrée)"
+        ],
+        "economies": [],
+        "evaluation": null
       }
     },
     {
@@ -337,19 +1088,77 @@
       "siteOfficiel": "https://lafrancehumaniste.fr/",
       "fiche": "https://trouvetoncandidat.fr/programme/dominique-de-villepin/",
       "sources": [
-        { "libelle": "Programme « Réussir à nouveau »", "url": "https://lafrancehumaniste.fr/", "date": "2026-11-20" }
+        {
+          "libelle": "Programme « Réussir à nouveau »",
+          "url": "https://lafrancehumaniste.fr/",
+          "date": "2026-11-20"
+        }
       ],
       "mesures": {
-        "travail": ["150 000 emplois associatifs en contrats de trois ans payés au SMIC", "VAE gratuite après dix ans d'activité"],
-        "retraites": ["Laisser chacun partir à l'âge de son choix selon une formule universelle", "Capitalisation publique à rendement fixe (15 milliards d'euros par an)", "Points supplémentaires pour la pénibilité"],
-        "impots": ["Rétablir l'ISF sur un barème proche de 2016", "Exonérer les successions en ligne directe jusqu'à 1 million d'euros", "Déficit sous 3 % en 2031"],
-        "sante": ["100 000 places d'EHPAD et de logements intermédiaires en dix ans", "Rembourser l'activité physique adaptée prescrite"],
-        "ecole": ["Internats d'excellence pour les métiers artisanaux et industriels", "Formation systématique aux premiers secours"],
-        "immigration": ["Livre blanc puis loi de programmation pluriannuelle sur l'immigration", "Spécialiser la moitié des centres de rétention pour les personnes sous OQTF"],
-        "securite": ["15 000 places en structures éducatives fermées pour primo-délinquants", "Procureur général élu pour six ans"],
-        "ecologie": ["Fixer un prix du carbone en France", "Environ 4,5 milliards d'euros de plus par an pour l'atténuation et l'adaptation"],
-        "europe": ["Créer une DARPA européenne", "Interdire les armes létales autonomes", "Porter le service militaire volontaire de 1 600 à 5 000 places"],
-        "institutions": ["Droit de vote à 16 ans"]
+        "travail": [
+          "150 000 emplois associatifs en contrats de trois ans payés au SMIC",
+          "VAE gratuite après dix ans d'activité"
+        ],
+        "retraites": [
+          "Laisser chacun partir à l'âge de son choix selon une formule universelle",
+          "Capitalisation publique à rendement fixe (15 milliards d'euros par an)",
+          "Points supplémentaires pour la pénibilité"
+        ],
+        "impots": [
+          "Rétablir l'ISF sur un barème proche de 2016",
+          "Exonérer les successions en ligne directe jusqu'à 1 million d'euros",
+          "Déficit sous 3 % en 2031"
+        ],
+        "sante": [
+          "100 000 places d'EHPAD et de logements intermédiaires en dix ans",
+          "Rembourser l'activité physique adaptée prescrite"
+        ],
+        "ecole": [
+          "Internats d'excellence pour les métiers artisanaux et industriels",
+          "Formation systématique aux premiers secours"
+        ],
+        "immigration": [
+          "Livre blanc puis loi de programmation pluriannuelle sur l'immigration",
+          "Spécialiser la moitié des centres de rétention pour les personnes sous OQTF"
+        ],
+        "securite": [
+          "15 000 places en structures éducatives fermées pour primo-délinquants",
+          "Procureur général élu pour six ans"
+        ],
+        "ecologie": [
+          "Fixer un prix du carbone en France",
+          "Environ 4,5 milliards d'euros de plus par an pour l'atténuation et l'adaptation"
+        ],
+        "europe": [
+          "Créer une DARPA européenne",
+          "Interdire les armes létales autonomes",
+          "Porter le service militaire volontaire de 1 600 à 5 000 places"
+        ],
+        "institutions": [
+          "Droit de vote à 16 ans"
+        ]
+      },
+      "economie": {
+        "annonce": "Déficit ramené sous 3 % en 2031, par l'extinction de niches fiscales et de nouvelles recettes sur les patrimoines et l'environnement (programme du 20 novembre 2026).",
+        "depenses": [
+          "Recherche : 5 Md€",
+          "Décarbonation et adaptation : 4,5 Md€/an de plus",
+          "Plan contre les violences : 3 Md€/an",
+          "Écoles : 1,4 Md€/an",
+          "Capitalisation publique pour les retraites : 15 Md€/an placés"
+        ],
+        "baissesImpots": [
+          "Successions en ligne directe exonérées jusqu'à 1 M€ (non chiffrée)"
+        ],
+        "recettes": [
+          "Fiscalité environnementale : 9 Md€",
+          "ISF rétabli : 8 Md€",
+          "Lutte contre la fraude : 2,5 Md€"
+        ],
+        "economies": [
+          "Extinction de niches fiscales : 35 Md€/an au bout de cinq ans"
+        ],
+        "evaluation": null
       }
     },
     {
@@ -364,20 +1173,64 @@
       "siteOfficiel": "https://www.nousfrance.fr/",
       "fiche": "https://trouvetoncandidat.fr/programme/xavier-bertrand/",
       "sources": [
-        { "libelle": "Entretien à L'Opinion, repris sur nousfrance.fr", "url": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/", "date": "2026-08-19" },
-        { "libelle": "Lettre aux maires", "url": "https://www.nousfrance.fr/2026/03/lettre-aux-maires-de-xavier-bertrand/", "date": "2026-03-30" }
+        {
+          "libelle": "Entretien à L'Opinion, repris sur nousfrance.fr",
+          "url": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
+          "date": "2026-08-19"
+        },
+        {
+          "libelle": "Lettre aux maires",
+          "url": "https://www.nousfrance.fr/2026/03/lettre-aux-maires-de-xavier-bertrand/",
+          "date": "2026-03-30"
+        }
       ],
       "mesures": {
-        "travail": ["Mieux partager les fruits de la croissance dans l'entreprise", "Harmoniser les jours de carence entre public et privé"],
-        "retraites": ["Possibilité de partir avant l'âge légal", "Confier le régime de base aux partenaires sociaux", "Ajouter un étage de capitalisation obligatoire"],
-        "impots": ["Réduire les dépenses publiques de 20 milliards d'euros par an pendant cinq ans", "Baisser le nombre de fonctionnaires"],
-        "sante": ["CHU multisites en partenariat public-privé", "Loi pluriannuelle de santé"],
-        "ecole": ["Réformer le système des bourses"],
-        "immigration": ["Mettre en place des quotas migratoires"],
-        "securite": ["Peines accrues contre ceux qui menacent ou agressent les maires", "Drones et télésurveillance contre les feux de forêt"],
+        "travail": [
+          "Mieux partager les fruits de la croissance dans l'entreprise",
+          "Harmoniser les jours de carence entre public et privé"
+        ],
+        "retraites": [
+          "Possibilité de partir avant l'âge légal",
+          "Confier le régime de base aux partenaires sociaux",
+          "Ajouter un étage de capitalisation obligatoire"
+        ],
+        "impots": [
+          "Réduire les dépenses publiques de 20 milliards d'euros par an pendant cinq ans",
+          "Baisser le nombre de fonctionnaires"
+        ],
+        "sante": [
+          "CHU multisites en partenariat public-privé",
+          "Loi pluriannuelle de santé"
+        ],
+        "ecole": [
+          "Réformer le système des bourses"
+        ],
+        "immigration": [
+          "Mettre en place des quotas migratoires"
+        ],
+        "securite": [
+          "Peines accrues contre ceux qui menacent ou agressent les maires",
+          "Drones et télésurveillance contre les feux de forêt"
+        ],
         "ecologie": [],
-        "europe": ["Partenariat renforcé avec le Groenland, par l'UE et le Danemark"],
-        "institutions": ["Rétablir le septennat avec un mandat unique", "« République des territoires » : plus de pouvoir aux élus locaux et aux préfets"]
+        "europe": [
+          "Partenariat renforcé avec le Groenland, par l'UE et le Danemark"
+        ],
+        "institutions": [
+          "Rétablir le septennat avec un mandat unique",
+          "« République des territoires » : plus de pouvoir aux élus locaux et aux préfets"
+        ]
+      },
+      "economie": {
+        "annonce": "Réduction des dépenses publiques de 20 Md€ par an pendant cinq ans, soit 100 Md€ au total.",
+        "depenses": [],
+        "baissesImpots": [],
+        "recettes": [],
+        "economies": [
+          "20 Md€/an de dépenses publiques en moins pendant cinq ans",
+          "Baisse du nombre de fonctionnaires (non chiffrée)"
+        ],
+        "evaluation": null
       }
     },
     {
@@ -392,20 +1245,71 @@
       "siteOfficiel": "https://upr.fr/",
       "fiche": "https://trouvetoncandidat.fr/programme/francois-asselineau/",
       "sources": [
-        { "libelle": "Programme 2022 (PDF)", "url": "https://upr.fr/post-img/uploads/2022/10/20220215_Programme-presi-leg-2022.pdf", "date": "2022-02-15" },
-        { "libelle": "Discours de rentrée 2026", "url": "https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale", "date": "2026-09-30" }
+        {
+          "libelle": "Programme 2022 (PDF)",
+          "url": "https://upr.fr/post-img/uploads/2022/10/20220215_Programme-presi-leg-2022.pdf",
+          "date": "2022-02-15"
+        },
+        {
+          "libelle": "Discours de rentrée 2026",
+          "url": "https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale",
+          "date": "2026-09-30"
+        }
       ],
       "mesures": {
-        "travail": ["Augmenter le SMIC", "Mettre fin aux travailleurs détachés après la sortie de l'UE"],
-        "retraites": ["Inscrire la retraite par répartition dans la Constitution"],
-        "impots": ["Deux tranches d'impôt supplémentaires au-delà de 250 000 € et 500 000 € de revenus", "Diviser par deux le budget de la présidence"],
-        "sante": ["Rétablir 265 000 lits hospitaliers", "Augmenter de 15 % le budget de l'hôpital public"],
-        "ecole": ["Revaloriser les bourses de 25 % sur le quinquennat"],
-        "immigration": ["Porter à 75 % au minimum le taux effectif d'expulsion"],
-        "securite": ["Augmenter de 20 % les budgets de la police et de la justice", "Perpétuité incompressible pour les crimes terroristes"],
-        "ecologie": ["Construire plusieurs nouvelles centrales nucléaires", "Multiplier par 5 la recherche sur les énergies propres"],
-        "europe": ["Sortir de l'UE (article 50) dès la première semaine", "Sortir de l'OTAN", "Arrêter les aides à l'Ukraine"],
-        "institutions": ["Supprimer la moitié des conseillers départementaux"]
+        "travail": [
+          "Augmenter le SMIC",
+          "Mettre fin aux travailleurs détachés après la sortie de l'UE"
+        ],
+        "retraites": [
+          "Inscrire la retraite par répartition dans la Constitution"
+        ],
+        "impots": [
+          "Deux tranches d'impôt supplémentaires au-delà de 250 000 € et 500 000 € de revenus",
+          "Diviser par deux le budget de la présidence"
+        ],
+        "sante": [
+          "Rétablir 265 000 lits hospitaliers",
+          "Augmenter de 15 % le budget de l'hôpital public"
+        ],
+        "ecole": [
+          "Revaloriser les bourses de 25 % sur le quinquennat"
+        ],
+        "immigration": [
+          "Porter à 75 % au minimum le taux effectif d'expulsion"
+        ],
+        "securite": [
+          "Augmenter de 20 % les budgets de la police et de la justice",
+          "Perpétuité incompressible pour les crimes terroristes"
+        ],
+        "ecologie": [
+          "Construire plusieurs nouvelles centrales nucléaires",
+          "Multiplier par 5 la recherche sur les énergies propres"
+        ],
+        "europe": [
+          "Sortir de l'UE (article 50) dès la première semaine",
+          "Sortir de l'OTAN",
+          "Arrêter les aides à l'Ukraine"
+        ],
+        "institutions": [
+          "Supprimer la moitié des conseillers départementaux"
+        ]
+      },
+      "economie": {
+        "annonce": "Pas de chiffrage 2027 publié. Le programme de 2022 s'appuyait sur la sortie de l'UE pour économiser la contribution française au budget européen.",
+        "depenses": [
+          "Budget de l'hôpital public +15 %",
+          "Budgets de la police et de la justice +20 %"
+        ],
+        "baissesImpots": [],
+        "recettes": [
+          "Deux tranches d'impôt au-delà de 250 000 € et 500 000 € de revenus (non chiffrées)"
+        ],
+        "economies": [
+          "Sortie de l'UE : fin de la contribution au budget européen (non chiffrée)",
+          "Budget de la présidence divisé par deux"
+        ],
+        "evaluation": null
       }
     },
     {
@@ -420,20 +1324,77 @@
       "siteOfficiel": "https://les-patriotes.fr/",
       "fiche": "https://trouvetoncandidat.fr/programme/florian-philippot/",
       "sources": [
-        { "libelle": "Projet pour la France 2026 (PDF)", "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf", "date": "2026-11-11" }
+        {
+          "libelle": "Projet pour la France 2026 (PDF)",
+          "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+          "date": "2026-11-11"
+        }
       ],
       "mesures": {
-        "travail": ["Réindustrialiser l'économie française"],
-        "retraites": ["Baisser l'âge de départ à la retraite"],
-        "impots": ["Permettre à l'État d'emprunter directement auprès de la Banque de France", "Alléger les impôts des indépendants et petites entreprises"],
-        "sante": ["« Liberté vaccinale » pour les citoyens et les soignants"],
-        "ecole": ["Éducation civique exigeante dans tout le secondaire", "Parcours différenciés dès 14 ans, dont l'apprentissage"],
-        "immigration": ["Mettre fin à l'immigration de travail", "Quitter Schengen pour rétablir les frontières nationales"],
-        "securite": ["Construire des dizaines de milliers de places de prison", "Peines planchers dès la première infraction"],
-        "ecologie": ["Mettre fin aux éoliennes sur terre et en mer", "Investir massivement dans le nucléaire"],
-        "europe": ["Quitter l'UE, l'euro, l'OTAN, la CEDH et l'OMS", "Arrêter le soutien militaire et financier à l'Ukraine"],
-        "institutions": ["Réserver toute révision de la Constitution au référendum", "RIC sur tout sujet"]
+        "travail": [
+          "Réindustrialiser l'économie française"
+        ],
+        "retraites": [
+          "Baisser l'âge de départ à la retraite"
+        ],
+        "impots": [
+          "Permettre à l'État d'emprunter directement auprès de la Banque de France",
+          "Alléger les impôts des indépendants et petites entreprises"
+        ],
+        "sante": [
+          "« Liberté vaccinale » pour les citoyens et les soignants"
+        ],
+        "ecole": [
+          "Éducation civique exigeante dans tout le secondaire",
+          "Parcours différenciés dès 14 ans, dont l'apprentissage"
+        ],
+        "immigration": [
+          "Mettre fin à l'immigration de travail",
+          "Quitter Schengen pour rétablir les frontières nationales"
+        ],
+        "securite": [
+          "Construire des dizaines de milliers de places de prison",
+          "Peines planchers dès la première infraction"
+        ],
+        "ecologie": [
+          "Mettre fin aux éoliennes sur terre et en mer",
+          "Investir massivement dans le nucléaire"
+        ],
+        "europe": [
+          "Quitter l'UE, l'euro, l'OTAN, la CEDH et l'OMS",
+          "Arrêter le soutien militaire et financier à l'Ukraine"
+        ],
+        "institutions": [
+          "Réserver toute révision de la Constitution au référendum",
+          "RIC sur tout sujet"
+        ]
+      },
+      "economie": {
+        "annonce": "La sortie de l'UE (« Frexit ») économiserait 20 Md€ par an selon le candidat. L'État emprunterait directement auprès de la Banque de France.",
+        "depenses": [
+          "Investissement massif dans le nucléaire (non chiffré)"
+        ],
+        "baissesImpots": [
+          "Allègement des impôts des indépendants et des petites entreprises (non chiffré)"
+        ],
+        "recettes": [],
+        "economies": [
+          "Sortie de l'UE : 20 Md€/an"
+        ],
+        "evaluation": null
       }
     }
-  ]
+  ],
+  "economie": {
+    "evaluation": {
+      "nom": "Trajectoires France",
+      "url": "https://trajectoiresfrance.com/",
+      "date": "2026-12-07",
+      "reference": {
+        "deficit2032": 7.6,
+        "dette2032": 139.8
+      },
+      "note": "Outil indépendant (éditeur non nommé) qui applique les mêmes hypothèses de croissance, d'inflation et de taux à tous les programmes, à partir des prévisions de la Banque de France, de la Commission européenne, du FMI et de l'OFCE. Les économies annoncées sans mesures détaillées ne sont retenues qu'à 20 %. Montants en milliards d'euros par an, en année pleine, avant effets sur la croissance et les intérêts."
+    }
+  }
 }

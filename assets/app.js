@@ -40,9 +40,9 @@
     return `<div class="badges">${b.join("")}</div>`;
   }
 
-  function measureList(items) {
+  function measureList(items, emptyText) {
     const shown = items.filter(matches);
-    if (!items.length) return `<p class="none">Pas de proposition trouvée sur ce thème.</p>`;
+    if (!items.length) return `<p class="none">${emptyText || "Pas de proposition trouvée sur ce thème."}</p>`;
     if (!shown.length) return `<p class="none">Aucune mesure ne correspond à la recherche.</p>`;
     return `<ul>${shown.map((m) => `<li>${highlight(m)}</li>`).join("")}</ul>`;
   }
@@ -112,9 +112,65 @@
       : `<p class="empty">Sélectionnez au moins un candidat.</p>`);
   }
 
+  const fmtMd = (n) => (n > 0 ? "+" : n < 0 ? "−" : "") + Math.abs(n).toLocaleString("fr-FR", { maximumFractionDigits: 1 });
+  const ECO_COLS = [
+    ["depenses", "Dépenses nouvelles"],
+    ["baissesImpots", "Baisses d'impôts"],
+    ["recettes", "Recettes nouvelles"],
+    ["economies", "Économies"],
+  ];
+
+  function ecoChart(list) {
+    const rows = list.filter((c) => c.economie && c.economie.evaluation);
+    const max = Math.max(...rows.flatMap((c) => [c.economie.evaluation.cout, c.economie.evaluation.financement]));
+    const pct = (v) => (v / max) * 100;
+    const ev = DATA.economie.evaluation;
+    const body = rows.map((c) => {
+      const e = c.economie.evaluation;
+      return `<div class="eco-row">
+        <div class="eco-name">${esc(c.nom)}</div>
+        <div class="eco-bars">
+          <div class="eco-half left"><div class="bar cout" style="width:${pct(e.cout)}%" title="${esc(c.nom)} : ${fmtMd(e.cout).replace("+", "")} Md€/an de dépenses nouvelles et baisses d'impôts"></div><span class="val">${e.cout.toLocaleString("fr-FR")}</span></div>
+          <div class="eco-half right"><div class="bar fin" style="width:${pct(e.financement)}%" title="${esc(c.nom)} : ${e.financement.toLocaleString("fr-FR")} Md€/an d'économies et de recettes nouvelles"></div><span class="val">${e.financement.toLocaleString("fr-FR")}</span></div>
+        </div>
+        <div class="eco-net"><strong>${fmtMd(e.solde)}</strong><span>déficit 2032 : ${e.deficit2032.toLocaleString("fr-FR")} %</span></div>
+      </div>`;
+    }).join("");
+    return `<figure class="eco-chart">
+      <figcaption>
+        <strong>Effet sur le budget de l'État, en milliards d'euros par an</strong>
+        <div class="legend"><span><i class="sw cout"></i>Dépenses nouvelles + baisses d'impôts</span><span><i class="sw fin"></i>Économies + recettes nouvelles</span><span>Solde : positif = déficit réduit</span></div>
+      </figcaption>
+      <div class="eco-head"><span></span><span class="l">coûte</span><span class="r">rapporte</span><span>solde</span></div>
+      ${body}
+      <p class="hint">Sans nouvelle mesure, le déficit serait de ${ev.reference.deficit2032.toLocaleString("fr-FR")} % du PIB en 2032 et la dette de ${ev.reference.dette2032.toLocaleString("fr-FR")} % (scénario de référence). Évaluation <a href="${esc(ev.url)}" target="_blank" rel="noopener">${esc(ev.nom)}</a>, ${fmtDate(ev.date)}. ${esc(ev.note)}</p>
+    </figure>`;
+  }
+
+  function renderEconomie() {
+    const list = sorted();
+    const cards = list.map((c) => {
+      const e = c.economie;
+      if (!e) return "";
+      const cols = ECO_COLS.map(([k, label]) => `<div><h4>${label}</h4>${measureList(e[k] || [], "Rien d'annoncé")}</div>`).join("");
+      const ev = e.evaluation
+        ? `<p class="eco-eval">Évaluation indépendante : coûte ${e.evaluation.cout.toLocaleString("fr-FR")} Md€/an, rapporte ${e.evaluation.financement.toLocaleString("fr-FR")} Md€/an, solde <strong>${fmtMd(e.evaluation.solde)} Md€/an</strong>, déficit ${e.evaluation.deficit2032.toLocaleString("fr-FR")} % et dette ${e.evaluation.dette2032.toLocaleString("fr-FR")} % du PIB en 2032. ${e.evaluation.note ? esc(e.evaluation.note) + " " : ""}<a href="${esc(e.evaluation.url)}" target="_blank" rel="noopener">Détail</a></p>`
+        : `<p class="eco-eval">Pas d'évaluation indépendante disponible : seuls les montants annoncés par le candidat sont présentés.</p>`;
+      return `<article class="card eco-card">
+        <h3><button data-open="${c.id}">${esc(c.nom)}</button></h3>
+        <div class="who">${esc(c.parti)}</div>
+        <p class="eco-annonce">${highlight(e.annonce)}${e.annonceSource ? ` <a href="${esc(e.annonceSource)}" target="_blank" rel="noopener">Source</a>` : ""}</p>
+        <div class="eco-cols">${cols}</div>
+        ${ev}
+      </article>`;
+    }).join("");
+    app.innerHTML = `<p class="lede eco-intro">Ce que chaque programme coûte et comment il serait financé. Les montants annoncés par les candidats sont souvent incomplets : l'évaluation indépendante applique les mêmes règles à tous, mais elle ne couvre que 8 candidats.</p>` +
+      ecoChart(list) + `<div class="eco-list">${cards}</div>`;
+  }
+
   function render() {
     document.querySelectorAll(".segmented button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.view === state.view)));
-    ({ theme: renderTheme, candidat: renderCandidat, comparer: renderComparer })[state.view]();
+    ({ theme: renderTheme, candidat: renderCandidat, comparer: renderComparer, economie: renderEconomie })[state.view]();
     writeHash();
   }
 
@@ -128,7 +184,7 @@
   }
   function readHash() {
     const p = new URLSearchParams(location.hash.slice(1));
-    if (["theme", "candidat", "comparer"].includes(p.get("vue"))) state.view = p.get("vue");
+    if (["theme", "candidat", "comparer", "economie"].includes(p.get("vue"))) state.view = p.get("vue");
     if (p.get("theme") && DATA.themes.some((t) => t.id === p.get("theme"))) state.theme = p.get("theme");
     const c = p.get("c");
     if (c && state.view === "candidat") state.candidat = c;
