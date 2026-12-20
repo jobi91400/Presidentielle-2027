@@ -20,7 +20,19 @@ puis ouvrir http://localhost:8000.
 ## Mettre à jour l'étude
 
 1. Modifier `data/candidats.json` : ajouter ou corriger des mesures, changer `statut` (`complet`, `premieres` ou `aucun`) quand un candidat publie son programme, compléter `sources`, et changer `miseAJour`.
-2. Publier : GitHub Pages republie le site automatiquement à chaque modification de la branche `main`.
+2. Publier : à chaque modification de la branche `main`, GitHub construit une nouvelle image Docker (`ghcr.io/jobi91400/presidentielle-2027:latest`). Il suffit ensuite de la retélécharger sur le NAS (voir ci-dessous).
+
+## Héberger sur un NAS Synology (Container Manager)
+
+L'image est construite automatiquement par GitHub Actions pour les processeurs Intel/AMD et ARM.
+
+1. Dans **Container Manager**, ouvrir **Projet**, puis **Créer**. Choisir un dossier (par exemple `/docker/presidentielle-2027`) et coller le contenu de `docker-compose.yml`.
+2. Lancer le projet. Le site répond sur `http://IP-DU-NAS:8080` (port modifiable dans le fichier).
+3. Pour l'exposer sur Internet, passer par **Panneau de configuration > Portail de connexion > Avancé > Proxy inversé** avec un certificat HTTPS.
+
+**Mettre à jour après une modification des données :** dans Container Manager, **Projet > presidentielle-2027 > Action > Construire** (ou `docker compose pull && docker compose up -d` en SSH). Pour que ce soit automatique, ajoutez un container Watchtower.
+
+Sans Docker : `docker build -t presidentielle-2027 .` puis `docker run -p 8080:80 presidentielle-2027`.
 
 ## Sources
 

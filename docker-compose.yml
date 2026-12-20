@@ -1,0 +1,7 @@
+services:
+  presidentielle-2027:
+    image: ghcr.io/jobi91400/presidentielle-2027:latest
+    container_name: presidentielle-2027
+    ports:
+      - "8080:80"
+    restart: unless-stopped
