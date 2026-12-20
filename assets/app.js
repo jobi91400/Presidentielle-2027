@@ -209,6 +209,15 @@
   document.getElementById("recherche").addEventListener("input", (e) => { state.q = e.target.value.trim(); render(); });
   document.getElementById("tri").addEventListener("change", (e) => { state.tri = e.target.value; render(); });
 
+  fetch("version.json", { cache: "no-cache" })
+    .then((r) => (r.ok ? r.json() : null))
+    .then((v) => {
+      if (!v || !v.version) return;
+      const extra = [v.commit, v.date ? fmtDate(v.date) : ""].filter(Boolean).join(", ");
+      document.getElementById("version").textContent = `Version ${v.version}${extra ? ` (${extra})` : ""}`;
+    })
+    .catch(() => {});
+
   fetch("data/candidats.json", { cache: "no-cache" })
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then((data) => {

@@ -21,9 +21,19 @@ jobs:
           registry: ghcr.io
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Version
+        id: v
+        run: |
+          echo "version=$(jq -r .version version.json)" >> "$GITHUB_OUTPUT"
+          echo "date=$(date -u +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
       - uses: docker/build-push-action@v6
         with:
           context: .
           platforms: linux/amd64,linux/arm64
           push: true
-          tags: ghcr.io/jobi91400/presidentielle-2027:latest
+          build-args: |
+            GIT_SHA=${{ github.sha }}
+            BUILD_DATE=${{ steps.v.outputs.date }}
+          tags: |
+            ghcr.io/jobi91400/presidentielle-2027:latest
+            ghcr.io/jobi91400/presidentielle-2027:${{ steps.v.outputs.version }}

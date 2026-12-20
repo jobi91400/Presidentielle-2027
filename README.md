@@ -22,6 +22,10 @@ puis ouvrir http://localhost:8000.
 1. Modifier `data/candidats.json` : ajouter ou corriger des mesures, changer `statut` (`complet`, `premieres` ou `aucun`) quand un candidat publie son programme, compléter `sources`, et changer `miseAJour`.
 2. Publier : à chaque modification de la branche `main`, GitHub construit une nouvelle image Docker (`ghcr.io/jobi91400/presidentielle-2027:latest`). Il suffit ensuite de la retélécharger sur le NAS (voir ci-dessous).
 
+## Numéro de version
+
+Le numéro est dans `version.json` et s'affiche en bas de page, avec le commit et la date de construction de l'image. Augmentez-le à chaque modification : le dernier chiffre pour une mise à jour des données, le deuxième pour une nouvelle fonctionnalité. L'image est aussi publiée sous ce numéro (`ghcr.io/jobi91400/presidentielle-2027:1.3.0`).
+
 ## Héberger sur un NAS Synology (Container Manager)
 
 L'image est construite automatiquement par GitHub Actions pour les processeurs Intel/AMD et ARM.
