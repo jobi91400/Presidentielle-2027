@@ -32,7 +32,7 @@ L'image est construite automatiquement par GitHub Actions pour les processeurs I
 
 **Mettre à jour après une modification des données :** dans Container Manager, **Projet > presidentielle-2027 > Action > Construire** (ou `docker compose pull && docker compose up -d` en SSH). Pour que ce soit automatique, ajoutez un container Watchtower.
 
-Sans Docker : `docker build -t presidentielle-2027 .` puis `docker run -p 8080:80 presidentielle-2027`.
+En ligne de commande, sans Container Manager : `docker build -t presidentielle-2027 .` puis `docker run -p 8080:80 presidentielle-2027`.
 
 ## Sources
 
