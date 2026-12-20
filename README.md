@@ -24,7 +24,7 @@ puis ouvrir http://localhost:8000.
 
 ## Numéro de version
 
-Le numéro est dans `version.json` et s'affiche en bas de page, avec le commit et la date de construction de l'image. Augmentez-le à chaque modification : le dernier chiffre pour une mise à jour des données, le deuxième pour une nouvelle fonctionnalité. L'image est aussi publiée sous ce numéro (`ghcr.io/jobi91400/presidentielle-2027:1.3.0`).
+Le numéro est dans `version.json` et s'affiche en bas de page, avec le commit et la date de construction de l'image. Augmentez-le à chaque modification : le dernier chiffre pour une mise à jour des données, le deuxième pour une nouvelle fonctionnalité. L'image est aussi publiée sous ce numéro (`ghcr.io/jobi91400/presidentielle-2027:1.3.1`).
 
 ## Héberger sur un NAS Synology (Container Manager)
 
