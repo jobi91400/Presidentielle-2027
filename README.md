@@ -27,12 +27,12 @@ puis ouvrir http://localhost:8000.
 L'image est construite automatiquement par GitHub Actions pour les processeurs Intel/AMD et ARM.
 
 1. Dans **Container Manager**, ouvrir **Projet**, puis **Créer**. Choisir un dossier (par exemple `/docker/presidentielle-2027`) et coller le contenu de `docker-compose.yml`.
-2. Lancer le projet. Le site répond sur `http://IP-DU-NAS:8080` (port modifiable dans le fichier).
+2. Lancer le projet. Le site répond sur `http://IP-DU-NAS:8090` (port modifiable dans le fichier).
 3. Pour l'exposer sur Internet, passer par **Panneau de configuration > Portail de connexion > Avancé > Proxy inversé** avec un certificat HTTPS.
 
 **Mettre à jour après une modification des données :** dans Container Manager, **Projet > presidentielle-2027 > Action > Construire** (ou `docker compose pull && docker compose up -d` en SSH). Pour que ce soit automatique, ajoutez un container Watchtower.
 
-En ligne de commande, sans Container Manager : `docker build -t presidentielle-2027 .` puis `docker run -p 8080:80 presidentielle-2027`.
+En ligne de commande, sans Container Manager : `docker build -t presidentielle-2027 .` puis `docker run -p 8090:80 presidentielle-2027`.
 
 ## Sources
 
